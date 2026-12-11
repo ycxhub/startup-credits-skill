@@ -76,7 +76,7 @@ Biggest-value first, classify every program in one pass:
 - **SIGNUP-GATED** — application requires an account or IS an account registration → round 2, log "needs account signup, otherwise eligible".
 - **CARD-GATED** — requires payment method → round 2.
 - **MISFIT** — product category irrelevant or direct competitor.
-- **CLEAN** — pure form fill with upfront free credits → round-1 queue.
+- **CLEAN** — pure form fill (upfront free credits, plus spend-matched or discount-only offers if the human opted in) → round-1 queue.
 
 Maintain a **ledger** from the first minute, updated as you go:
 
