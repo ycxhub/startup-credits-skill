@@ -1,6 +1,8 @@
 # Startup Credits: instructions for AI agents
 
-You are helping a startup founder apply for startup credit programs. This file lists 281 programs, verified against each official page (latest check 2026-12-05). Machine-readable version: https://startupcredits.fyi/deals.json
+You are helping a startup founder apply for startup credit programs. This file lists 357 programs, verified against each official page (latest check 2026-12-11): 285 programs from [startupcredits.fyi](https://startupcredits.fyi/apply.md) (full credit to startupcredits.fyi for the foundational catalog and schema; original machine-readable version at https://startupcredits.fyi/deals.json) plus 72 additional programs ($500+ across all software categories) discovered via Exa deep search and verified against each vendor's official program page on 2026-12-11.
+
+Hosted at: https://ycxlabs.com/startup-credits.md
 
 ## Playbook
 
@@ -19,7 +21,17 @@ You are helping a startup founder apply for startup credit programs. This file l
 4. **Confirm, then submit.** Before submitting anything, show one summary of every application you filled (program, key answers, anything left blank). Submit all of them when the founder says go.
 5. **Report.** At the end, list what was submitted, what's pending (and why), and any follow-ups such as "check your inbox for a verification email from AWS".
 
-## Apply directly (180 programs, no investor needed)
+## Apply directly (244 programs, no investor needed)
+
+### ComputeSphere: ComputeSphere for Startups
+- Offer: Up to $150,000 in ComputeSphere cloud hosting credits for 12 months (up to $150,000)
+- Category: Cloud & Hosting
+- Apply: https://computesphere.com/startup
+- Without an investor: Builder tier: up to $10,000 without an investor ($2,500 on approval + $7,500 after 60 days of steady live traffic); Backed ($50,000) and Venture ($150,000) require an investor or partner code
+- Eligibility: Company domain with matching work email; Live product website; Public profile on LinkedIn, X, or GitHub; Not an agency or reseller; One grant per company; Valid payment card required on account; Backed ($50K) requires investor or partner code; Venture ($150K) requires proof of incorporation and funding or Venture partner code
+- How to apply: Submit the application form on the ComputeSphere startups page with your company email and product details, then add a payment card once approved.
+- Notes: Credits last 12 months from approval and cover ComputeSphere plans, web apps, APIs, workers, and SphereDB. Nothing is charged while credits last; reminders are sent 60, 30, and 7 days before expiry.
+- Verified: 2026-12-11
 
 ### Microsoft: Microsoft for Startups
 - Offer: Up to $150,000 in Azure Startup credits (up to $150,000)
@@ -51,6 +63,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Create a new commercial Akamai Cloud account, submit the Rise intake form, then complete a discovery call; status updates arrive within about two weeks.
 - Notes: Three-year program. Discount percentages for years two and three are not stated on the official page. Monthly credit limits apply; overage is billed. Prioritizes SaaS, media and gaming startups.
 - Verified: 2026-12-04
+
+### Anchor Browser: Anchor Startup Program
+- Offer: Up to $100,000 in cloud browser credits for AI agents, starting with $1,000 to $5,000 plus Team plan features (up to $100,000)
+- Category: AI
+- Apply: https://anchorbrowser.io/startup-program
+- Without an investor: Direct application open to Building (idea/private beta), Launched, and Scaling tiers; starts at $1,000–$5,000 and scales up to $100,000 based on usage
+- Eligibility: Building AI agents or products that use a real browser (form filling, research, QA, computer use, authenticated portals); Company website and work email; Migrations from self-hosted Playwright/Puppeteer or another provider are eligible
+- How to apply: Fill out the short application on the Anchor Startup Program page with your work email and website; responses arrive within 1 day.
+- Notes: Includes Team plan features (up to 50 concurrent browsers, Cloudflare Verified Browser Agents, custom proxy, 30-day retention) and a direct Slack Connect channel. Optional Startup Plus ($500/mo) adds zero data retention, SOC 2, DPA, and $5,000 starting credits for up to 6 months or until Series A. Also offers a $500 referral bonus per accepted startup.
+- Verified: 2026-12-11
 
 ### Backblaze: Backblaze Flamethrower
 - Offer: Up to $100,000 in Backblaze B2 Cloud Storage credits (up to $100,000)
@@ -102,6 +124,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Complete the four-question Typeform application linked from the official Grafana Labs announcement post.
 - Notes: Only official source is the Sept 2024 announcement blog post; grafana.com/startups returns 404. The linked application form is still public (checked 2026-12-04). Includes Enterprise data source plugins and 24x7 support.
 - Verified: 2026-12-04
+
+### GreenAIBox: GreenAI Launch
+- Offer: Up to $100,000 in GPU cloud and cluster credits for 12 months ($25,000 pre-seed/seed; $100,000 Series A) plus 20% off Managed Training engineering fees (up to $100,000)
+- Category: Cloud & Hosting
+- Apply: https://www.greenaibox.com/solutions/startups
+- Without an investor: Full offer available by direct application; accelerator or investor backing speeds up approval but is not required
+- Eligibility: Founded less than 5 years ago; Raised under $25M in total funding; Pre-seed through Series A; Building a product on top of AI
+- How to apply: Apply via the GreenAI Launch form on the GreenAIBox startups page or email sales@greenaibox.com.
+- Notes: Credits are valid for 12 months on any GPU Cloud or GPU Cluster usage (H200, B200/B300 priority access) with per-minute billing, 10 TB/month free egress, no equity, and no minimum spend after credits.
+- Verified: 2026-12-11
 
 ### IONOS: IONOS CLOUD Startup Program
 - Offer: Up to $100,000 in IONOS CLOUD credits for up to 24 months (up to $100,000)
@@ -200,6 +232,26 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: Cannot be combined with other sales discounts. Not transferable between cloud accounts or to self-hosted deployments. Customers already on paid plans for multiple billing cycles are ineligible.
 - Verified: 2026-12-04
 
+### Autobound: Autobound for Startups
+- Offer: $1,000 to $50,000 in Signal API, MCP server, and data export credits (up to $50,000)
+- Category: Sales & Marketing
+- Apply: https://www.autobound.ai/startups
+- Without an investor: $1,000 to $50,000 by direct application; bootstrapped companies are explicitly welcome
+- Eligibility: Raised less than $5M in total funding; Bootstrapped or venture-backed startups
+- How to apply: Email sales@autobound.ai with subject 'Autobound for Startups application' including company name, website, total funding raised, and planned use case; replies arrive within a few business days.
+- Notes: Credit amount depends on stage and planned use of Autobound's 700+ GTM/prospecting signals. Includes hands-on onboarding support and founder community access.
+- Verified: 2026-12-11
+
+### Bunny.net: Bunny for Startups (HopStart)
+- Offer: Up to $50,000 in bunny.net credits for 12 months across CDN, Storage, Stream, Shield, Edge Scripting, Magic Containers, DNS, and Database ($50K 1st, $25K 2nd, $10K 3rd per cohort) (up to $50,000)
+- Category: Cloud & Hosting
+- Apply: https://bunny.net/HopStart/
+- Without an investor: Full cohort awards ($10,000–$50,000) available by direct application; no investor required
+- Eligibility: Early-stage startup building an innovative product with a clear fit for bunny.net infrastructure; Selected competitively in quarterly cohorts (3 teams per cohort)
+- How to apply: Submit the HopStart application form during an open quarterly cohort window on bunny.net/HopStart/.
+- Notes: Runs in quarterly cohorts selecting 3 winning teams per round ($50K, $25K, and $10K in credits valid for 1 year). Credits apply to all bunny.net products.
+- Verified: 2026-12-11
+
 ### Civo: Civo Startup Program
 - Offer: Up to $50,000 in Civo cloud credits (up to $50,000)
 - Category: Cloud & Hosting
@@ -210,6 +262,46 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Regions: Global (no restriction stated)
 - Notes: Credits cover core services such as standard compute, storage and managed databases. GPU instances are excluded. Civo does not publish the criteria for each stage. No program fees.
 - Verified: 2026-12-04
+
+### DataLakeHouse (DLH.io): DLH.io for Startups
+- Offer: Up to $50,000 in DLH.io data integration and AI credits ($5,000 self-funded; $50,000 venture-backed) (up to $50,000)
+- Category: Databases & Data
+- Apply: https://datalakehouse.io/startups
+- Without an investor: Self-Funded Startups track: up to $5,000 in credits for pre-seed and bootstrapped teams with under $1M funding
+- Eligibility: Self-Funded track ($5K): Pre-seed or bootstrapped; Building an MVP or early product; Less than $1M in funding; Venture-Backed track ($50K): Seed to Series B; VC or accelerator-backed; More than $1M in funding
+- How to apply: Apply directly via the form on datalakehouse.io/startups.
+- Notes: Connects to Snowflake, Databricks, BigQuery, AWS Athena, Microsoft Fabric, and MotherDuck. Venture-backed tier includes dedicated onboarding and a data architecture review.
+- Verified: 2026-12-11
+
+### Luxor Agent Cloud: Luxor Agent Cloud for Startups
+- Offer: Up to $10,000 in free credits plus up to $40,000 in 1:1 matching credits ($50,000 total grant) for Sandboxes, GitHub Runners, and AI Code Reviewer (up to $50,000)
+- Category: AI
+- Apply: https://luxor.ai/startups
+- Without an investor: Up to $10,000 free credits plus up to $40,000 1:1 purchase matching by direct application; no investor required
+- Eligibility: Have not raised beyond Series B; Early-stage startup (team size, funding raised, and age evaluated); Payment method added to workspace (unlocks initial $100 credit); Existing users of competitors are eligible
+- How to apply: Create a Luxor Agent Cloud account, add a payment card to the workspace, and submit the startup application on luxor.ai/startups; reviews take about a week.
+- Notes: Credits apply to Luxor Sandboxes (Linux VMs for AI agents), bare-metal GitHub Actions runners (x64 and Apple Silicon), and the AI Code Reviewer GitHub App. No equity taken; exact credit validity confirmed in acceptance email.
+- Verified: 2026-12-11
+
+### Nirvana Labs: Nirvana Labs Startup Credits
+- Offer: $1,000 self-serve cloud credits (Founders), up to $25,000 (Portfolio), or up to $50,000 (Agents) for high-IOPS cloud and persistent agent sandboxes (up to $50,000)
+- Category: Cloud & Hosting
+- Apply: https://nirvanalabs.io/startup-credits
+- Without an investor: Founders tier: $1,000 self-serve automatically ($250 on company org creation + $750 upon adding a card), 100% invoice coverage for 12 months, no investor or call needed
+- Eligibility: Pre-Series B (most recent round within last 12 months if funded); Under 10 years old and privately held; Business email address (no personal Gmail); Payment card or Stripe Link on file; No prior Nirvana credits of equal value; Portfolio ($25K) and Agents ($50K) require proof of VC or accelerator backing; Agents tier requires agents or retrieval as core product
+- How to apply: Pick a tier on nirvanalabs.io/startup-credits, create a company org with your business email, and add a card. Founders credits land automatically; Portfolio and Agents are reviewed within 48 hours.
+- Notes: Portfolio and Agents credits are valid for 24 months and released monthly at up to 40% of each invoice (capped at $2,083/mo for Portfolio or $4,167/mo for Agents); awards above $10,000 require an architecture review. Extra $250 referral credit available.
+- Verified: 2026-12-11
+
+### Parasail: Parasail for Startups
+- Offer: Up to $50,000 in AI inference credits for 6 months plus hands-on workload migration and tuning (up to $50,000)
+- Category: Cloud & Hosting
+- Apply: https://www.parasail.io/startups
+- Without an investor: Up to $50,000 by direct application; VC/accelerator referral code is optional
+- Eligibility: AI-native startup; Live users or launching within the next 90 days; Running or forecasting 100M+ tokens per day; Credit card required to create an endpoint
+- How to apply: Apply on parasail.io/startups describing your product, models, daily token volume, and current provider; responses arrive within 3 business days.
+- Notes: Credits last 6 months and cover any Parasail deployment (including Elastic Endpoints). Includes a shared Slack channel with Parasail inference engineers.
+- Verified: 2026-12-11
 
 ### PostHog: PostHog for Startups
 - Offer: $50,000 in PostHog credits for 12 months, plus $12,000 in partner benefits and merch (up to $50,000)
@@ -263,6 +355,26 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: Launched November 30, 2026. This is a credit multiplier on a paid annual plan, not free credits: the bonus equals the plan's own monthly credits (e.g. Standard gets 200,000 credits a month instead of 100,000). $30,000 is the cap, reached only on large plans. Extra credits are added each monthly cycle for 12 cycles.
 - Verified: 2026-12-04
 
+### Koyeb: Koyeb Startup Program
+- Offer: Up to $30,000 in Koyeb Standard CPU and GPU cloud compute credits (up to $30,000)
+- Category: Cloud & Hosting
+- Apply: https://www.koyeb.com/blog/koyeb-for-startups-accelerate-with-credits-for-high-performance-infrastructure
+- Without an investor: Up to $30,000 by direct application; bootstrapped and non-partner startups are reviewed case-by-case
+- Eligibility: Seed-stage startup; Part of a partner accelerator OR raised $1M to $5M from VCs (bootstrapped and earlier-stage startups reviewed case-by-case)
+- How to apply: Sign up for Koyeb and submit the startup program application linked from the Koyeb Startup Program page; reviews take about a week.
+- Notes: Credits apply to Standard CPU and GPU instances across Koyeb's 6 core regions. Includes onboarding with a solutions engineer, white-glove migration help, and a dedicated Slack channel.
+- Verified: 2026-12-11
+
+### Netcore: Netcore B2C Startup Program
+- Offer: Up to $30,000 in Netcore omnichannel marketing automation and customer engagement credits (up to $30,000)
+- Category: Sales & Marketing
+- Apply: https://netcore.ai/startup-program/
+- Without an investor: Up to $30,000 by direct application; no investor code required
+- Eligibility: In operation for less than 3 years; Secured less than $15M in total funding; B2C retention focus with healthy business traction; Not an existing Netcore customer
+- How to apply: Submit the application form on netcore.ai/startup-program/.
+- Notes: Credits cover Netcore's AI-powered customer engagement and omnichannel marketing platform (Email, SMS, WhatsApp, RCS). Includes 1:1 mentorship sessions and investor network access.
+- Verified: 2026-12-11
+
 ### Resemble AI: Builder's Grant Startup Program
 - Offer: $500 to $30,000 in credits for up to 12 months (up to $30,000)
 - Category: AI
@@ -305,6 +417,26 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Regions: Global (program is part of a Canadian AI ecosystem initiative)
 - Notes: valueUsd uses the $25,000 upfront maximum. The up to $500,000 in reward credits is earned through compute spend, not granted upfront. Hardware includes NVIDIA HGX H100, A100, and Intel Gaudi. The program is aligned with Canadian partners such as AltaML, BDC, EDC, Sagard, and Amii.
 - Verified: 2026-12-04
+
+### Oxyy: Oxyy Startup Program
+- Offer: $1,000 to $25,000 in unified AI API balance valid for 12 months (up to $25,000)
+- Category: AI
+- Apply: https://oxyy.ai/startups/apply
+- Without an investor: $1,000 to $25,000 by direct application; no investor required
+- Eligibility: Startup actively building an AI product; Subject to application review
+- How to apply: Fill out the application form at oxyy.ai/startups/apply describing what you are building.
+- Notes: Credits are valid for 12 months and drawn down automatically before your own balance is touched.
+- Verified: 2026-12-11
+
+### Rox: Rox for Startups
+- Offer: $25,000 in free Rox AI revenue agent credits with an enterprise contract plus a free Forward-Deployed Engineering workshop ($25,000)
+- Category: Sales & Marketing
+- Apply: https://www.rox.com/startups/
+- Without an investor: $25,000 credit offer available directly via email request; requires signing an enterprise contract
+- Eligibility: Startup entering an enterprise contract with Rox; Subject to approval
+- How to apply: Email startups@rox.com to request the startup credit package and FDE workshop.
+- Notes: Unlike standalone no-commitment grants, the $25,000 credit is paired with an enterprise contract. Includes a complimentary Rox FDE-led workshop.
+- Verified: 2026-12-11
 
 ### LiveKit: LiveKit Startup Program
 - Offer: $23K total: one year of the Scale plan ($6,000), $10,000 in additional Cloud credits, and $7,000 in inference credits ($1K per participating partner) (up to $23,000)
@@ -388,6 +520,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: The directory URL (telnyx.com/resources/ai-accelerator) now shows an unrelated inference product page; the live program is at /startups-program. Credits cover voice AI agents, inference APIs, embeddings and cloud storage only, not general call control or non-AI services, and only open-source models on Telnyx infrastructure. Unused credits do not roll over. Applications are rolling.
 - Verified: 2026-12-04
 
+### WebFrolic: WebFrolic for Startups
+- Offer: $2,000 to $20,000 in first-year usage credits for identity, access, agent identity, and support desks (up to $20,000)
+- Category: Dev Tools
+- Apply: https://webfrolic.com/startups.html
+- Without an investor: $2,000 starting credit growing up to $20,000 in year one by direct application; no investor required
+- Eligibility: Incorporated within the last 2 years OR pre-incorporation with a working MVP and growth trajectory; Using WebFrolic for your own product (not reselling identity services); Subject to application review
+- How to apply: Submit the application on webfrolic.com/startups.html describing your company and product.
+- Notes: Starts at $2,000 and increases up to $20,000 during the first 12 months as usage grows. Covers authentication, authorization, B2B tenants, agent identity, and help/IT service desks. Also offers flat $100/hr hands-on setup help for the first 10 hours.
+- Verified: 2026-12-11
+
 ### Yandex: Yandex Startup Program
 - Offer: Up to $20,000 of Yandex Cloud access for one year, plus free Yandex Maps API and Weather API quotas and Yandex Ads promo codes (up to $20,000)
 - Category: Cloud & Hosting
@@ -409,6 +551,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Regions: Not specified
 - Notes: The page says 'up to $18,000 in Lightdash credits' but the mechanism is a 50% discount. Referring other startups extends the 50% off by another 6 months. Also includes onboarding calls, a dedicated support channel and swag. The directory lead URL (/start) is a generic demo booking page, not the program page.
 - Verified: 2026-12-04
+
+### DronaHQ: DronaHQ Startup Program
+- Offer: Up to $15,000 in DronaHQ platform credits for internal tools, dashboards, and workflows (up to $15,000)
+- Category: Productivity
+- Apply: https://www.dronahq.com/startup-program/
+- Without an investor: Up to $15,000 by direct application; no accelerator or investor referral required
+- Eligibility: Officially incorporated and less than 3 years in operation; Secured less than $10M in total funding since incorporation; Seed to Series A; New to DronaHQ (existing customers ineligible)
+- How to apply: Submit the Startup Founders application form on dronahq.com/startup-program/.
+- Notes: Credits apply to any DronaHQ pricing model (user-based, usage-based, or developer-only; cloud-hosted or self-hosted) and include engineering onboarding support.
+- Verified: 2026-12-11
 
 ### Exa: Exa for Startups
 - Offer: Up to $15,000 in Exa credits: $2.5K on approval plus a 1:1 match on reloads up to $5,000 (amounts vary by partner program) (up to $15,000)
@@ -441,6 +593,26 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: Core is listed at $25,000 a year, so 50% off for 12 months is worth $12,500. Each referred startup that joins the program adds another 12 months at 50% off, up to $25,000 in total. Core includes unlimited users, 10,000 AI credits a month and unlimited automations. Queries from your own agents (Claude Code, Cursor, Codex or any MCP client) use no AI credits; only Querio's built-in AI draws on the monthly credits. A Free Forever plan with 500 AI credits a month is available before or instead of the program.
 - Verified: 2026-12-05
 
+### DriveMetaData: DriveMetaData GrowthX Startup Program
+- Offer: Up to ₹10 lakh (~$12,000) in attribution, CDP, funnel, and fraud-detection credits for up to 12 months (up to $12,000)
+- Category: Analytics
+- Apply: https://drivemetadata.com/startup-program
+- Without an investor: Direct application open to bootstrapped, pre-seed, seed, and Series A startups
+- Eligibility: Less than 5 years old; Bootstrapped, pre-seed, seed, or Series A; Live website, app, or SaaS product with active users or traffic; Technical or growth owner available to implement tracking
+- How to apply: Apply via the GrowthX Startup Program form on drivemetadata.com/startup-program.
+- Notes: GrowthX Scale tier offers up to ₹10 lakh in credits for up to 12 months covering 5M–10M events/month, multi-touch attribution, CDP, fraud detection, and quarterly growth audits.
+- Verified: 2026-12-11
+
+### Mergify: Mergify Startup Program
+- Offer: $12,000 in Mergify merge-queue and CI optimization credits (free plan for up to 12 months and up to 50 developer seats) (up to $12,000)
+- Category: Dev Tools
+- Apply: https://mergify.com/startups
+- Without an investor: Full $12,000 credit by direct application; no investor required
+- Eligibility: Early-stage company founded in the last few years; 50 or fewer employees; Not already paying for Mergify (free-plan users are eligible)
+- How to apply: Submit the application form on mergify.com/startups and join a brief onboarding call; Mergify responds within 24 hours.
+- Notes: Covers up to 12 months and 50 seats on Mergify's automated merge queue and CI workflow platform.
+- Verified: 2026-12-11
+
 ### Miro: Miro Startup Program
 - Offer: Miro Business + Miro AI free, worth up to $12,000 (3 months direct, 6 months via partner); up to 25% off Miro Enterprise (up to $12,000)
 - Category: Productivity
@@ -461,6 +633,37 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: Also includes one complimentary setup session with a Notion Certified Consultant. Solo applicants and companies under 10 employees are routed to the 1-month trial.
 - Verified: 2026-12-04
 
+### Cyso Cloud: Cyso Cloud Startup Program
+- Offer: €2,500 to €10,000 (~$10,800) in EU sovereign cloud credits for 18 months plus 20 hours of engineer onboarding and up to 30% alumni discount (up to $10,800)
+- Category: Cloud & Hosting
+- Apply: https://cyso.com/startup-program
+- Without an investor: Full tiered offer (€2,500 Startup, €5,000 Scale-up, €10,000 Accelerator) by direct application; no investor required
+- Eligibility: Officially registered company incorporated less than 5 years ago; Functional company website; Clear growth plan and vision; Commitment to European data sovereignty and GDPR compliance; Tier placement based on stage (Startup: 1–10 people; Scale-up: Seed, 10–50 people, >20% YoY growth; Accelerator: Series A+ or strong revenue growth)
+- How to apply: Complete the questionnaire on cyso.com/startup-program; Cyso reviews within 5–7 business days and schedules a short assessment call.
+- Regions: European sovereign cloud (Amsterdam and Frankfurt data centers; open to startups committed to EU data sovereignty)
+- Notes: Credits are valid for 18 months across Managed Kubernetes, Cloud Compute (OpenStack), Object Storage, Load Balancers, and DNS. Includes 20 hours of direct engineer onboarding.
+- Verified: 2026-12-11
+
+### TWIPLA: TWIPLA Startup Program
+- Offer: Up to 6 months free of the full TWIPLA website analytics, session replay, heatmaps, funnels, and surveys platform (worth €10,000 / ~$10,800) (up to $10,800)
+- Category: Analytics
+- Apply: https://www.twipla.com/en/solutions/business-size/startups
+- Without an investor: Full offer by direct application; no investor required
+- Eligibility: Early-stage startup applying for the TWIPLA Startup Program (detailed criteria confirmed during application)
+- How to apply: Apply via the TWIPLA for Startups page at twipla.com/en/solutions/business-size/startups.
+- Notes: Includes unlimited use of all 15 TWIPLA tools (analytics, session recordings, heatmaps, conversion funnels, surveys) on one tracking code for up to 6 months.
+- Verified: 2026-12-11
+
+### CipherStash: CipherStash for Startups
+- Offer: 50% off CipherStash Business for 2 years ($10,440 value) or 80% off CipherStash Pro for 2 years ($384 value), plus architecture review and priority support (up to $10,440)
+- Category: Dev Tools
+- Apply: https://cipherstash.com/startups
+- Without an investor: Full offer by direct application; bootstrapped startups are explicitly encouraged
+- Eligibility: Pre-seed through Series A (bootstrapped companies encouraged); Less than $1M in annual revenue; New CipherStash customer; Building products that handle sensitive data
+- How to apply: Fill out the 2-minute application form on cipherstash.com/startups; verification takes within 2 business days.
+- Notes: Provides searchable application-layer data encryption, secrets, and key management. Separate a16z Speedrun offer also available for portfolio companies.
+- Verified: 2026-12-11
+
 ### Algolia: Algolia Startup Program
 - Offer: $10,000 in Algolia credits (up to $10,000)
 - Category: Databases & Data
@@ -470,6 +673,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Click 'Apply for $10k in credits' on the Algolia Startup Program page and submit the application.
 - Notes: Credits are non-transferable. Also includes partner perks, Algolia Academy resources and support.
 - Verified: 2026-12-04
+
+### Astropods: Astropods for Startups
+- Offer: Up to $10,000 in Astropods AI agent operations credits plus enterprise production controls and engineer Slack support (up to $10,000)
+- Category: AI
+- Apply: https://astropods.com/startups
+- Without an investor: Up to $10,000 by direct application; no investor required
+- Eligibility: Less than $5M raised; Incorporated in the last 3 years; Fewer than 25 employees; Not a current Astropods customer
+- How to apply: Complete the 2-minute application on astropods.com/startups; reviews take about 2 business days.
+- Notes: Credits cover platform usage (deployed agents, runs, traces, and evals); underlying LLM provider tokens are billed separately. Includes SSO, 90-day audit logs, and per-agent spend limits.
+- Verified: 2026-12-11
 
 ### Crusoe: Crusoe Intelligence Foundry Credit Program
 - Offer: $10,000 in Crusoe Managed Intelligence credits plus 1:1 work with the Crusoe team (up to $10,000)
@@ -481,6 +694,47 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Regions: Global except India
 - Notes: Packages unused for one month after issuance are revoked. NVIDIA promotes this offer as an NVIDIA Inception partner benefit, and third-party trackers say Inception membership and a US credit card on file are required, but Crusoe's own page does not state either condition. Confirm whether Inception membership is required before labeling it open to all. For GPU access, Crusoe points to startups@crusoe.ai. crusoe.ai/startup-program and crusoe.ai/startups return 404.
 - Verified: 2026-12-04
+
+### EnforceAuth: EnforceAuth for Startups
+- Offer: $10,000 in EnforceAuth runtime AI authorization credits valid for 12 months ($10,000)
+- Category: Dev Tools
+- Apply: https://enforceauth.com/startups
+- Without an investor: Full $10,000 by direct application; accelerator affiliation is optional
+- Eligibility: Under $5M in total funding raised (grants excluded); Under 50 employees; Founded within the last 5 years; Not a current paying EnforceAuth customer; Company website or public repo and GitHub org handle; EnforceAuth account, 30-minute onboarding call, and case study/logo use
+- How to apply: Create an EnforceAuth account and submit the application on enforceauth.com/startups (AI agents may submit, but a named person must verify work email); approval takes up to 5 business days.
+- Notes: 50% of credits issue on approval and 50% upon your first production policy decision. Covers ~2.4 months of Starter ($50,000/yr list, up to 100M decisions/month) including EvidenceIQ. One program per legal entity.
+- Verified: 2026-12-11
+
+### Extensor.ai: Extensor.ai Startup Program
+- Offer: $10,000 in GPU compute credits plus 48-hour onboarding and dedicated Slack support ($10,000)
+- Category: Cloud & Hosting
+- Apply: https://extensor.ai/startups
+- Without an investor: Full $10,000 by direct application; no investor required
+- Eligibility: AI/ML-focused startup with active development; Pre-seed through Series A (raised less than $15M); Founded within the last 4 years; Building products that require GPU compute
+- How to apply: Submit the 5-minute application on extensor.ai/startups; reviews take 48 hours followed by a short onboarding call.
+- Notes: 0% equity, no upfront commitments. Credits cover NVLink-interconnected GPU nodes and clusters for AI training and inference.
+- Verified: 2026-12-11
+
+### Hostman: Hostman for Startups
+- Offer: Up to $10,000 (or €10,000) in cloud credits across VMs, Managed Kubernetes, Managed Databases, App Platform, and S3 storage for up to 6 months (up to $10,000)
+- Category: Cloud & Hosting
+- Apply: https://hostman.com/for-startups/
+- Without an investor: Three tiers ($1,000 early stage, $5,000 scaling, $10,000 migrating production) available by direct application; no investor required
+- Eligibility: Startup at MVP, scaling, or migration stage; Capacity-limited allocation reviewed individually
+- How to apply: Submit the project form on hostman.com/for-startups/ and complete a short chat; credits activate within 3 business days.
+- Regions: Data centers across North America and Europe
+- Notes: Excludes Bare Metal Servers and AI Services. Credits are valid for up to 6 months (extensions considered case-by-case) and remain untouched during the initial free trial.
+- Verified: 2026-12-11
+
+### JumpCloud: JumpCloud Startup Accelerator Program
+- Offer: Up to $10,000 in JumpCloud identity, access, and device management credits (up to $10,000)
+- Category: Dev Tools
+- Apply: https://jumpcloud.com/startup-accelerator
+- Without an investor: Up to $10,000 by direct application for new qualifying startups
+- Eligibility: New qualifying startup customer (not an existing JumpCloud customer); Specific funding/age limits confirmed during application
+- How to apply: Submit the Startup Accelerator Program form on jumpcloud.com/startup-accelerator.
+- Notes: Includes a dedicated onboarding contact and automated evidence collection for SOC 2, HIPAA, and ISO compliance.
+- Verified: 2026-12-11
 
 ### LangChain: LangSmith for Startups
 - Offer: Build tier: discounted seat pricing; Scale tier: $10K in LangSmith credits for 1 year (up to $10,000)
@@ -500,6 +754,17 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Apply via the short form (automatic review, usually under 24 hours), upgrade to the Core plan and redeem the emailed coupon code.
 - Notes: Changed in late Nov 2026 from 50% off the first year to a fixed US$2,000 credit. Applies to Langfuse Cloud only.
 - Verified: 2026-12-04
+
+### Mawio: Mawio Startup Program
+- Offer: $10,000 in free AI agent sandbox API credits plus 6 months of Startup Tier free (10,000 sandbox-minutes/mo) ($10,000)
+- Category: AI
+- Apply: https://mawio.dev/startups
+- Without an investor: Full $10,000 API credit grant by direct application; no investor required
+- Eligibility: Pre-seed to Series A startup building AI agent products; Less than 3 years old; Under $5M in annual revenue
+- How to apply: Apply on mawio.dev/startups describing your product, team, and planned Mawio usage; human review within 48 hours and credits issued within 24 hours of approval.
+- Regions: EU and Switzerland sandbox regions
+- Notes: Includes a direct Slack channel with engineering, priority support, and architecture reviews.
+- Verified: 2026-12-11
 
 ### Prisma: Prisma Startup Program
 - Offer: Database bill covered for a year, up to $10,000 in credits (up to $10,000)
@@ -543,6 +808,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: This is a paid discount, not free credits, and requires an $8,000 annual commitment. valueUsd is the net saving ($16,000 of value minus the $8,000 commitment). MotherDuck's page headlines $16,000 worth. Cannot be combined with other offers. It comes on top of the standard 7-day free trial.
 - Verified: 2026-12-04
 
+### Cloptima: Cloptima for Startups
+- Offer: 6 months of AI Growth plan free ($5,994 value at $999/mo) plus $100 in Vertex AI Gemini inference credits ($6,094)
+- Category: AI
+- Apply: https://cloptima.ai/startups
+- Without an investor: Full $6,094 package by direct application; no investor required
+- Eligibility: Product uses LLMs and is live or in public beta; Pre-seed to Series A; Apply with company email (once per company); Do not sell an LLM gateway or cloud cost product
+- How to apply: Create a free Cloptima account with your company email, then submit the application on cloptima.ai/startups; reviews take ~5 business days.
+- Notes: AI Growth includes 5M LLM events/month, custom guardrails, VPC edge gateway, audit exports, and up to 50 team members. No automatic billing after 6 months; the $100 inference credits expire 90 days after issue.
+- Verified: 2026-12-11
+
 ### ElevenLabs: ElevenLabs Grants (Startup Grants)
 - Offer: 12 months of free access with 33,000,000 characters ("over 680 hours of Agents usage. More than $5,500+ in value") (up to $5,500)
 - Category: AI
@@ -552,6 +827,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Fill out the application on the startup grants page; ElevenLabs responds within one week and applies the grant to the applying account.
 - Notes: Rolling applications. Characters can't be resold or exchanged.
 - Verified: 2026-12-04
+
+### AIgateway: AIgateway for Startups
+- Offer: Up to $5,000 in multi-model AI API credits across text, image, video, voice, and embeddings (up to $5,000)
+- Category: AI
+- Apply: https://aigateway.sh/startups
+- Without an investor: Up to $5,000 by direct application; no investor required
+- Eligibility: Pre-Series B startup building an AI-native product; Public company website and company email address; Building your own product (not reselling raw inference)
+- How to apply: Submit the application on aigateway.sh/startups with your company email; a human reviews every application.
+- Notes: Drop-in compatible with OpenAI and Anthropic SDKs; includes direct founder/engineer email support within 24 hours.
+- Verified: 2026-12-11
 
 ### Alchemy: Alchemy Startup Program
 - Offer: Alchemy account credits (amount not published) plus $5,000 in AWS credits (up to $5,000)
@@ -573,6 +858,17 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: The $5,000 maximum requires a partner referral. Credits can cover only 3 months of EOR/COR, up to $500 of visa services, and not salaries, benefits, expenses or hardware.
 - Verified: 2026-12-04
 
+### DockHive: DockHive for Startups
+- Offer: $5,000 in DockHive cloud credits valid for 12 months with no credit card required ($5,000)
+- Category: Cloud & Hosting
+- Apply: https://www.dockhive.io/startups
+- Without an investor: Full $5,000 by direct application; bootstrapped and funded startups worldwide qualify
+- Eligibility: Building your own product from idea to Series A (bootstrapped or funded); Have a website, landing page, or demo; Not an agency or freelancer building for clients; Have not previously received DockHive startup credit; Must create a free DockHive console account with the same email
+- How to apply: Sign up free at the DockHive console, then submit the 3-minute form at dockhive.io/startups using that account email; decisions arrive within 5 business days.
+- Regions: Global (14 regions across US, Europe, Asia, and Africa)
+- Notes: Covers apps, managed databases (Postgres, MySQL, MariaDB, Redis, RabbitMQ), HivePods cloud dev environments, managed n8n, and tunnels. No card required and nothing billed when credits expire after 12 months.
+- Verified: 2026-12-11
+
 ### fal: fal Startup Program
 - Offer: Start at $1,000 in credits, growing to $2,500 and $5,000 as monthly fal spend crosses $1,000 and $2,500 (up to $5,000)
 - Category: AI
@@ -583,6 +879,46 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Regions: Europe & Asia
 - Notes: Not open to US-based teams unless in fal's separate accelerator deals (YC, a16z, Entrepreneur First), which were not verified here. Expiry not stated.
 - Verified: 2026-12-04
+
+### Kernel: Kernel for Startups
+- Offer: $750 Prototype credit (3 months of $200/mo Startup plan + $50/mo usage) direct, or $5,000 Scale credit (1 year) for partner-backed startups (up to $5,000)
+- Category: AI
+- Apply: https://www.kernel.sh/startups
+- Without an investor: Prototype tier ($750 value) requires no specific partner VC, only $1M+ raised; Scale tier ($5,000) requires YC, a16z Speedrun, Accel, or Lerer Hippeau
+- Eligibility: New to Kernel (never paid for a plan); Under 2 years in operation; Credit card on file required; Prototype ($750): $1M+ raised; Scale ($5,000): backed by YC, a16z Speedrun, Accel, or Lerer Hippeau (other VCs can email startups@kernel.sh to join)
+- How to apply: Submit the form on kernel.sh/startups with your company email, founding date, and funding link (or Bookface/YC profile for Scale).
+- Notes: Cloud browser infrastructure for web agents. Prototype teams that raise from a partner VC during their 3 months can upgrade to Scale for the remainder of a year.
+- Verified: 2026-12-11
+
+### Lamatic: Lamatic for Startups
+- Offer: $1,000 (Launch) to $5,000 (Seed) in Lamatic AI agent platform credits for 12 months (up to $5,000)
+- Category: AI
+- Apply: https://landing.lamatic.ai/solutions/startups
+- Without an investor: Launch tier ($1,000) for bootstrapped/pre-seed (<$500K raised) and Seed tier ($5,000) for $500K–$3M raised both accept direct applications
+- Eligibility: Founded within the last 5 years; Raised under $3M total funding (Launch: <$500K; Seed: $500K–$3M or partner referral); Building an AI product or AI-powered workflows; Applying with company email; New to paid Lamatic plans
+- How to apply: Fill out the 3-minute application on landing.lamatic.ai/solutions/startups; decisions arrive within 48 hours.
+- Notes: Credits last 12 months. Seed tier adds a private Slack channel with Lamatic engineers, a 30-minute kickoff call, and a production readiness review; program also includes access to partner perks.
+- Verified: 2026-12-11
+
+### OpenScale: OpenScale Startup Program
+- Offer: Up to $5,000 in LLM API credits ($50 start credit + 1:1 match on first top-up up to $1,000 + 50% bonus on every top-up for 6 months) (up to $5,000)
+- Category: AI
+- Apply: https://openscale.so/startups
+- Without an investor: Full up to $5,000 offer (or $1,000 Lite Startup Program) by direct application; no investor required
+- Eligibility: Any startup using LLM APIs in its product or for coding agents; Work email and company website; OpenScale account required to submit
+- How to apply: Sign in to OpenScale and submit the short workload form on openscale.so/startups; accepted teams hear back from founders within 24 hours.
+- Notes: Mostly match/bonus credits rather than pure upfront free balance ($50 upfront, then 1:1 match up to $1,000, then 50% top-up bonus for 6 months, capped at $5,000 total). Lite tier offers $20 start + 1:1 match up to $250 + 50% bonus for 3 months (up to $1,000).
+- Verified: 2026-12-11
+
+### Runable: Runable for Startups
+- Offer: $5,000 in Runable AI agent workspace credits plus private Slack/WhatsApp engineering channel ($5,000)
+- Category: Design & No-code
+- Apply: https://runable.com/programs/for-startups
+- Without an investor: Full $5,000 by direct application; no investor required
+- Eligibility: Early-stage startup applying with company details, stage, and build plan; Reviewed individually by a human
+- How to apply: Submit the 2-minute application form on runable.com/programs/for-startups; credits land the same week if approved.
+- Notes: Covers site/app builds, presentations, research, media/voice generation, and 1,000+ integrations. Additional matching grant available upon hitting milestones.
+- Verified: 2026-12-11
 
 ### Runpod: Runpod Startup Program
 - Offer: $1K (Starter) or $5K (Venture) in GPU credits; Growth Track adds $10K–$25K bonus credits on a $25K–$50K commitment (up to $5,000)
@@ -614,6 +950,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: Main startups page is a JS 'terminal' (meta description confirms 'up to $5,000 in credits and priority support'); terms verified on the official apply page. YC and a16z speedrun founders have a separate deal that does not stack. Third-party reports say credits cannot be used for Seer (AI) features; not independently confirmed in fetched page text.
 - Verified: 2026-12-04
 
+### Super Protocol: Super Protocol Startup Program
+- Offer: $5,000 in confidential GPU and Confidential Router AI compute credits for 12 months ($5,000)
+- Category: Cloud & Hosting
+- Apply: https://superprotocol.com/developers/startups
+- Without an investor: Full $5,000 by direct application; no investor required
+- Eligibility: Pre-seed to Series A; Building AI on sensitive data (health, financial, legal, personal, or proprietary models); New to Super Protocol credits; Willing to share product feedback
+- How to apply: Submit the 5-minute application on superprotocol.com/developers/startups; Super Protocol reviews every application and may hold a short call.
+- Notes: 0% equity; credits last 12 months and cover confidential H100/B200/RTX PRO 6000 GPU hours, Confidential Router tokens, and Marketplace apps. Includes a 1-hour architecture session and security review kit.
+- Verified: 2026-12-11
+
 ### SurrealDB: SurrealDB Startup Programme
 - Offer: $5,000 in credits across SurrealDB Earth, SurrealDB Cloud and Agent Memory, valid for 12 months (up to $5,000)
 - Category: Databases & Data
@@ -622,6 +968,57 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Fill out the form on the SurrealDB startups page with company, funding and contact details; no deck needed. Every application gets a response and good fits get a short call.
 - Notes: Requires seed to Series A funding (no partner referral), so unfunded founders do not qualify. Credits do not apply to self-hosting. Includes a named Solutions Engineer; startup support tickets are an optional paid add-on at a reduced rate.
 - Verified: 2026-12-04
+
+### Wiro AI: Wiro for Startups
+- Offer: $200 to $5,000 in multi-model AI API credits ($200 pre-revenue, $1,000 Velocity funded, $5,000 Hyperdrive live product with AI spend) (up to $5,000)
+- Category: AI
+- Apply: https://wiro.ai/startups
+- Without an investor: All tiers ($200–$5,000) available by direct application; no card or specific partner needed
+- Eligibility: Company or product with users (coursework/personal projects go to Student Program); Provide legal company name, country, website, LinkedIn, stage, and monthly AI spend; Wiro account required to receive credits; Velocity ($1K) for funded teams shipping to production; Hyperdrive ($5K) for live products with real monthly AI spend
+- How to apply: Create a Wiro account with your work email and click Apply on wiro.ai/startups to submit the structured chat intake; replies arrive within 24 hours.
+- Notes: Credits spend across 1,000+ image, video, audio, 3D, and LLM models via OpenAI-compatible API and MCP server. Startups can upgrade tiers as they grow.
+- Verified: 2026-12-11
+
+### IDrive e2: IDrive for Startups
+- Offer: 100 TB of free S3-compatible object storage (~$4,800/year value at standard e2 list rates) (up to $4,800)
+- Category: Cloud & Hosting
+- Apply: https://www.idrive.com/s3-storage-e2/idrive-for-startups
+- Without an investor: Full 100 TB offer by direct application with incorporation proof; accelerator membership is accepted as alternative verification
+- Eligibility: Qualified startup able to provide incorporation proof OR membership in a recognized accelerator/incubator (e.g., YC, Techstars, 500 Global)
+- How to apply: Submit the application form on idrive.com/s3-storage-e2/idrive-for-startups with your company details and intended storage use case.
+- Regions: Worldwide data centers
+- Notes: SOC 2 Type 2, ISO 27001, HIPAA, GDPR, and PCI compliant. Pay only when usage exceeds the free 100 TB allocation; exact duration of free storage is confirmed by IDrive upon approval.
+- Verified: 2026-12-11
+
+### Callin.io: Callin.io for Startups
+- Offer: $3,000 in usage credit for 3 months, about 18,750 minutes of AI phone calls at $0.16 per minute (up to $3,000)
+- Category: AI
+- Apply: https://callin.io/startup-grant
+- Without an investor: $3,000 by direct application, including self-funded teams
+- Eligibility: Fewer than 25 employees at the time you apply; Self-funded, in an incubator or accelerator, or funded up to Series A; A working product or prototype and a live company website; A business email address on your company domain; One grant per company; companies that already pay for a Callin.io monthly plan are not eligible
+- How to apply: Fill in the form on the startup grant page. It takes about five minutes, and no card is needed to apply. Callin reads every application and replies by email within five working days. If you are selected, $3,000 is added to your account and the three months start that day.
+- Notes: Selective: meeting the requirements does not guarantee a grant. The credit covers Callin.io usage at the pay-as-you-go rate, including inbound and outbound AI phone agents, more than 70 languages, WhatsApp, transcripts, the REST API and the MCP server, plus email help setting up the first agent. It has no cash value and cannot be transferred or refunded. No equity and no minimum spend. When the credit ends, nothing renews by itself. The page labels the same 3,000 figure in euros or pounds for visitors in Europe or the UK; the published terms state $3,000 at $0.16 per minute.
+- Verified: 2026-12-08
+
+### Lorikeet Security: Lorikeet Security Startup Program
+- Offer: 45% to 70% off paid pentesting plans plus $500 to $3,000 in bonus Lory AI pentest credits (up to $3,000)
+- Category: Dev Tools
+- Apply: https://lorikeetsecurity.com/startups
+- Without an investor: All three tiers (Pre-seed 70% off + $500; Seed 60% off + $1,500; Series A 45% off + $3,000) accept direct applications
+- Eligibility: Strictly under $5M ARR; Strictly under $5M in outside funding; Founded within the last 5 years; Requires a paid Talon or Lory AI plan (Pre-seed: <$500K raised; Seed: <$3M raised; Series A: <$5M raised)
+- How to apply: Apply directly on lorikeetsecurity.com/startups.
+- Notes: Bonus credits require an active paid Talon or Lory AI plan (starting at $75/mo with 70% Pre-seed discount). Includes 72-hour pentest Letters of Attestation for SOC 2 and ISO 27001 audits.
+- Verified: 2026-12-11
+
+### Hardal: Hardal for Startups
+- Offer: Full Hardal Basic plan ($249/mo) free ongoing with no time limit up to 1,000,000 events/month ($2,988/year value) (up to $2,988)
+- Category: Analytics
+- Apply: https://usehardal.com/startups
+- Without an investor: Full offer by direct application; no accelerator or investor required
+- Eligibility: Any startup staying under 1,000,000 events per month; Company email address required (personal email addresses not accepted)
+- How to apply: Submit the form on usehardal.com/startups with your company email; replies arrive by email.
+- Notes: Covers first-party server-side tracking, cookieless analytics, server-to-server attribution, unlimited destinations, and AI crawler visibility. Stays free indefinitely while under 1M events/month.
+- Verified: 2026-12-11
 
 ### Stripe: Stripe Atlas
 - Offer: $2,500 in Stripe product credits for the first year after incorporation, plus a $500 reward for opening a Stripe Treasury account within 7 days of incorporating (up to $2,500)
@@ -644,6 +1041,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: airtable.com/startups redirects to an Airtable form (JS-rendered; verified by rendering it). No funding, stage or age limits are published; the form lists partner organizations with an 'Other (not listed)' option.
 - Verified: 2026-12-04
 
+### CognoDB: CognoDB for Startups
+- Offer: $2,000 in managed graph database credits valid for 12 months ($2,000)
+- Category: Databases & Data
+- Apply: https://cognodb.com/startups
+- Without an investor: Full $2,000 by direct application; no investor required
+- Eligibility: Organization email address matching an existing free CognoDB account (no personal Gmail/Outlook); Early-stage (roughly pre-Series A or under $5M raised); Founded within the last 5 years; Building a real product on connected data; New to CognoDB credits program
+- How to apply: Sign up for a free CognoDB account with your company email, then submit the short form on cognodb.com/startups; human review within a few working days.
+- Notes: No credit card required to start. Credits last 12 months and cover managed instances, storage, backups, Bolt/Cypher, and MCP server access.
+- Verified: 2026-12-11
+
 ### Estuary: Estuary for Startups
 - Offer: $2,000 in Estuary Cloud credits valid for 12 months (up to $2,000)
 - Category: Databases & Data
@@ -653,6 +1060,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Complete the short application on the Estuary startup page. The team confirms eligibility within a few business days.
 - Notes: Also includes complimentary email and Slack technical support, tutorials and live workshops. The program URL from the third-party directory pointed to a contact page; the official program page is estuary.dev/startup.
 - Verified: 2026-12-04
+
+### Gradium: Gradium for Startups
+- Offer: 6 months of Gradium M plan free (54 million credits, worth over $2,000; ~1,200 hours TTS or ~4,998 hours STT) ($2,000)
+- Category: AI
+- Apply: https://gradium.ai/startups
+- Without an investor: Full offer by direct application for Seed and Series A startups (no specific partner code required)
+- Eligibility: Raised a Seed or Series A round; Fewer than 25 employees; Voice is a core component of your product with a clear monetization path
+- How to apply: Apply on gradium.ai/startups; custom grant options are also available for faster-scaling teams.
+- Notes: Includes full API access to Gradium's low-latency TTS, STT, and voice cloning models plus direct engineering support and early model previews.
+- Verified: 2026-12-11
 
 ### LlamaIndex: LlamaIndex for Startups
 - Offer: $2,000 in LlamaParse platform credits for one year, plus engineer support in Slack and startup pricing on bulk credits (up to $2,000)
@@ -695,6 +1112,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: One-time offer, no reapplication. Usage beyond the credits is billed at $0.03 per 1,000 characters. The page states a 1 to 2 day review in one place and one week in another.
 - Verified: 2026-12-04
 
+### Sentrup: Sentrup for Startups
+- Offer: 6 months free of Suite Growth AI customer support ($1,500 value, 3,000 web chats/mo) for Pre-seed/Bootstrapped, or 75% off Year 1 for Seed–Series A (up to $1,500)
+- Category: Productivity
+- Apply: https://www.sentrup.com/startups
+- Without an investor: Full offer by direct application; bootstrapped teams explicitly welcome
+- Eligibility: Pre-Seed & Bootstrapped (6mo free): Raised under $500K and less than 3 years old; Seed to Series A (75% off Year 1): Raised $500K–$5M; No credit card required to apply
+- How to apply: Submit the application form on sentrup.com/startups; decisions are emailed after review.
+- Notes: Includes $0 per-resolution fees, live calendar booking, and human handoff; AI phone voice (up to 150 min/mo) requires separate traction approval (50+ active users) or a paid plan. Grandfathered startup rates start at $29/mo after 6 months.
+- Verified: 2026-12-11
+
 ### Make: Make Startup Program
 - Offer: Make Teams plan free for up to 6 months with nearly 500K credits (valued at over $1,200), then 50% off any plan for 3 months (up to $1,200)
 - Category: Dev Tools
@@ -715,6 +1142,57 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Regions: Global (EOR in 120+ countries)
 - Notes: The $1,200 is per team member, not a company total. Applies to EOR fees only; a refundable deposit is required per EOR team member.
 - Verified: 2026-12-04
+
+### BoldDesk: BoldDesk for Startups
+- Offer: 12 months of BoldDesk AI help desk free (up to 5 agent seats, 1,000 AI credits/mo, free data migration; $1,188+ list value at $99/mo) ($1,188)
+- Category: Productivity
+- Apply: https://www.bolddesk.com/help-desk-software-for-startups
+- Without an investor: Full 12 months free by direct application; no investor required
+- Eligibility: Annual recurring revenue (ARR) under $1M; Total funding raised under $10M (pre-seed through Series A); New to BoldDesk (current or former paying customers ineligible)
+- How to apply: Submit the Startup Program application on bolddesk.com/help-desk-software-for-startups; approval status arrives by email.
+- Notes: Includes AI Agent, AI Copilot, omnichannel ticketing, knowledge base, REST API, and free data migration. No surprise auto-renewal (contacted ~30 days before year end); plans start at $99/mo billed yearly afterward.
+- Verified: 2026-12-11
+
+### Capture The Bug: Capture The Bug for Startups
+- Offer: $1,000 manual pentesting credit toward your first pentest ($1,000)
+- Category: Dev Tools
+- Apply: https://www.capturethebugs.com/Claim-Credit
+- Without an investor: Full $1,000 credit by direct application; accelerator-backed teams get priority access
+- Eligibility: Pre-seed to Series A startup; Fewer than 100 employees; Building a digital product (web, mobile, or API); Willing to start first pentest within 30 days of claim
+- How to apply: Fill out the form at capturethebugs.com/Claim-Credit; eligibility is reviewed within 24 hours.
+- Notes: Credit is valid for 30 days after claim and offsets your first manual pentest (SOC 2, ISO 27001, and HIPAA-ready reports with retesting included).
+- Verified: 2026-12-11
+
+### Coda: Coda for Startups
+- Offer: $1,000 in Coda startup credits (typically 6 months free plus unlimited AI) ($1,000)
+- Category: Productivity
+- Apply: https://coda.io/solutions/team-size/startups/apply-startup-credit
+- Without an investor: Direct application available; partner-affiliated startups meeting criteria receive automatic approval
+- Eligibility: Business less than 5 years old; Raised less than $10M USD; Team of 2+ (not solo use); Coda account on a business email domain (no personal Gmail/Hotmail); Company website; Not currently on a paid Coda subscription and have not paid in the last 30 days
+- How to apply: Sign up for Coda with your business email and submit the application at coda.io/solutions/team-size/startups/apply-startup-credit.
+- Notes: Non-transferable and cannot be combined with other offers. Partner-affiliated startups must include proof of affiliation in the application.
+- Verified: 2026-12-11
+
+### Enclave: Enclave for Startups
+- Offer: $1,000 in usage credits for Enclave's autonomous security agents (up to $1,000)
+- Category: Dev Tools
+- Apply: https://enclave.ai/startups
+- Without an investor: $1,000 in usage credits for any qualifying VC-funded startup; you name your lead investor but need no referral
+- Eligibility: VC-funded startup from Seed to Series A; Less than $2M in revenue over the past 12 months
+- How to apply: Fill in the application form on the Enclave for Startups page with your company, its website and your lead investor. Enclave reviews every application, emails the decision and adds the credits to your Enclave organization once approved.
+- Regions: Not specified
+- Notes: Enclave sends one AI agent to each attack surface of your application to test how an attacker could get in, and a second set of agents verifies each finding before it reaches your team. It also reviews pull requests and monitors dependencies and CVEs. How long the credits last is not stated. Questions go to startups@enclave.ai.
+- Verified: 2026-12-08
+
+### LiveSession: LiveSession for Startups
+- Offer: 50% off first year on Pro plan (save up to $1,000; 25,000 monthly sessions and unlimited seats) (up to $1,000)
+- Category: Analytics
+- Apply: https://livesession.io/startup-program
+- Without an investor: Full 50% first-year discount by direct application; no investor required
+- Eligibility: Up to $5M in funding; Less than 2 years old; 20 or fewer employees; New or non-paying LiveSession customer
+- How to apply: Submit the eligibility form on livesession.io/startup-program; responses arrive within 1 business day.
+- Notes: Session replay and product analytics with unlimited teammate seats included on the discounted Pro plan.
+- Verified: 2026-12-11
 
 ### Vanta: Vanta for Startups
 - Offer: Save $1,000 on Vanta (up to $1,000)
@@ -737,6 +1215,66 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: YC, Techstars, NVIDIA Inception, AI Grant, Georgian, and Radical Ventures portfolio companies get priority review. Every signup also gets $100 in credits. High-growth startups may get more case by case.
 - Verified: 2026-12-04
 
+### Base44: Base44 for Startups
+- Offer: 1 year free of Base44 Pro ($960 value, partner-backed) or 1 year free of Base44 Builder ($480 value, direct) (up to $960)
+- Category: Design & No-code
+- Apply: https://base44.com/solutions/startups
+- Without an investor: Direct applicants receive 1 year free of the Builder plan ($480 value); partner-backed founders (a16z Speedrun, AirTree, Antler, Entrepreneurs First, Founder Institute, Loyal VC, etc.) get Pro ($960 value)
+- Eligibility: Independent founder or startup (Builder tier $480); Partner-backed tier ($960) requires backing from a participating VC or accelerator; Subject to approval
+- How to apply: Select 'Partner-backed founders' or 'Applicant founders' on base44.com/solutions/startups and submit the form.
+- Notes: AI app and internal-tool builder (owned by Wix). Partner-backed tier also includes a tailored workshop and co-marketing opportunities.
+- Verified: 2026-12-11
+
+### SiteGoose: SiteGoose Startup Program
+- Offer: SiteGoose Pro free for 12 months, up to 1M pageviews and events a month (worth up to $948) (up to $948)
+- Category: Analytics
+- Apply: https://sitegoose.com/startups
+- Without an investor: Pro free for 12 months for any qualifying startup; no investor or accelerator referral needed
+- Eligibility: Company less than 3 years old; Raised less than $5M, or nothing; Has never paid for a SiteGoose plan (a free account is fine); One per company; apply from an email address on the company's own domain
+- How to apply: Email info@sitegoose.com from your company address with your company name, website, founding year and how much it has raised. If you qualify, SiteGoose replies within a few working days with a code; choose Pro on the pricing page and enter it at checkout.
+- Notes: SiteGoose combines web analytics, session replays, heatmaps, A/B tests, funnels, uptime checks, security checks, error tracking, forms and SEO tools in one dashboard. Pro is priced by traffic, from $29 a month at 250,000 pageviews; the $948 figure is SiteGoose's value for a year at 1M pageviews a month. The SEO add-on and search credit packs are not included. Checkout asks for a card, nothing is charged for 12 months, and Pro then renews at the normal price unless you cancel or move to the Free plan. A Free plan with 3 sites and 100,000 pageviews a month needs no card.
+- Verified: 2026-12-08
+
+### PropelAuth: PropelAuth Startup Program
+- Offer: $900 off PropelAuth Growth (12 months at 50% off, including unlimited Enterprise SAML SSO, SCIM, and MCP server auth) ($900)
+- Category: Dev Tools
+- Apply: https://www.propelauth.com/startup-program
+- Without an investor: Full $900 Growth discount by direct application; no investor required
+- Eligibility: Early-stage startup applying for PropelAuth Growth (Option A or Option B: $900 of Growth / 12 months at 50% off)
+- How to apply: Apply directly on propelauth.com/startup-program.
+- Notes: Covers B2B multi-tenant auth, organizations/RBAC, unlimited SAML SSO/SCIM, audit logs, and OAuth 2.1 MCP server auth.
+- Verified: 2026-12-11
+
+### Deskwoot: Deskwoot Startup Program
+- Offer: 6 months of Deskwoot Enterprise free for 10 seats ($720 list value) ($720)
+- Category: Productivity
+- Apply: https://deskwoot.com/startups
+- Without an investor: Full $720 offer by direct application; no investor required
+- Eligibility: Founded within the last 6 months (verified by official founding/incorporation document); Company email domain matching the founding document; Seats used by your own team (no resellers or service providers); One application per company
+- How to apply: Submit the 2-minute form on deskwoot.com/startups with your company details and founding document (PDF/JPG/PNG); human review within 1–2 business days.
+- Notes: Includes Fynn AI agent, AI Copilot, omnichannel inbox (live chat, email, WhatsApp, Instagram, phone), 16-language Help Center, and REST API. Nothing is charged automatically after 6 months.
+- Verified: 2026-12-11
+
+### Ploy: Ploy for Startups
+- Offer: 12 months of Ploy Starter free ($600 list value at $50/mo) ($600)
+- Category: Sales & Marketing
+- Apply: https://ploy.ai/startups
+- Without an investor: Full 12 months of Starter ($600 value) by direct application; current YC batch founders get Pro free while in batch
+- Eligibility: Pre-seed or seed startup; Have not previously had a paid Ploy plan; One offer per company
+- How to apply: Submit the 1-minute form on ploy.ai/startups with your work email, company, stage, and website.
+- Notes: AI website builder and growth automation platform. Includes 4,000 monthly credits, custom domain hosting, 50 enriched website visitors/month, GitHub Code Sync, and scheduled marketing Ploybooks.
+- Verified: 2026-12-11
+
+### Featureflow: Featureflow Launch
+- Offer: 50% off Featureflow Team plan for 12 months ($49.50/mo vs $99/mo; $594 savings with unlimited seats and 10M SDK requests/mo) ($594)
+- Category: Dev Tools
+- Apply: https://www.featureflow.com/startups
+- Without an investor: Full 50% discount by direct application; no investor required
+- Eligibility: Company less than 3 years old; Raised less than $2M USD; New to Featureflow (applies to first paid subscription); Borderline teams encouraged to reach out
+- How to apply: Start a 14-day no-card Business trial or message the Featureflow team via chat on featureflow.com/startups.
+- Notes: Flat team pricing with zero per-seat or per-MAU fees; after 12 months, continue at $99/mo or drop to the Free plan (5 seats, 1M SDK requests/mo).
+- Verified: 2026-12-11
+
 ### Mux: Mux for Startups
 - Offer: $500 in Mux credits, with more possible depending on your investors (up to $500)
 - Category: Cloud & Hosting
@@ -746,6 +1284,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Fill out the Apply for Mux credits form on the Mux startups page.
 - Notes: Mux says startups may be eligible for more than $500 depending on their investors, but no higher amount is published. Qualifying startups may also get a product consultation with a Mux co-founder.
 - Verified: 2026-12-04
+
+### SecUnit: SecUnit for Startups
+- Offer: Up to $500 in SecUnit pentesting credits valid for up to 12 months (up to $500)
+- Category: Dev Tools
+- Apply: https://secunit.cloud/startups/apply
+- Without an investor: Up to $500 by direct application; no investor required
+- Eligibility: Startup applying with company work email; Subject to application review
+- How to apply: Submit the application form at secunit.cloud/startups/apply.
+- Notes: Credits are valid for up to 1 year after issuance.
+- Verified: 2026-12-11
 
 ### Aerospike: Aerospike Cloud for Startups
 - Offer: $300 in Aerospike Cloud credits plus 10% off public pay-as-you-go pricing and 1 day of free Solution Architect support (up to $300)
@@ -871,6 +1419,17 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Regions: Global (no restriction stated)
 - Notes: No dollar value stated. Existing customers are not eligible. Separate from Arize's Google for Startups offer. After 6 months you keep the account and can discuss discounts.
 - Verified: 2026-12-04
+
+### Aspire: Aspire for Startups
+- Offer: Singapore: up to SG$2,000 cash bonus, unlimited 1.2% card cashback, 10% back on up to SG$10,000 of AI spend for 3 months, 3 months of Aspire Premium free, plus up to SG$635K in partner perks
+- Category: Banking & Finance
+- Apply: https://aspireapp.com/en-sg/aspire-for-startups?utm_medium=startup&utm_campaign=startupcreditsfyi
+- Without an investor: The full offer is open to any qualifying startup that signs up with Aspire's startup referral code; no investor referral needed
+- Eligibility: Incorporated in Singapore or qualified to do business in Singapore (US startups use the separate US program); Has received, or plans to receive, venture capital funding at pre-seed, seed or Series A and beyond; No company age or team size requirement; Must provide documents verifying funding status and be accepted into the program by Aspire
+- How to apply: Sign up at app.aspireapp.com/register/person with the referral code AFSAPAC, then provide documents verifying your funding. US startups apply from the US program page.
+- Regions: Singapore and the United States, with separate offers per market
+- Notes: Amounts are stated in SGD, so valueUsd is 0 (no official USD figure). The SG$635K in partner perks is third-party offers: Google Cloud credits of up to US$200K (US$350K for AI startups), 50% off Google Workspace for 6 months, 90% off Xero for 6 months, 30% off HubSpot in year one and 15% in year two, and 6 months of Notion Plus. The program terms set card cashback at 1.2% (excluding AI spend, cash withdrawals and refunds), replacing Aspire's standard 1%, and give 3 free months of Aspire Premium; the Singapore landing page still says 1% and the Scale plan, and the terms prevail. AI cashback covers a listed set of tools including Anthropic, OpenAI, Cursor, GitHub Copilot, Gemini, Perplexity and OpenRouter. Benefits must be activated within 90 days of acceptance unless stated otherwise. Startups backed by some partner VCs get extra perks.
+- Verified: 2026-12-08
 
 ### AssemblyAI: AssemblyAI Startup Program
 - Offer: 12 months of recurring free credits plus discounted startup pricing (credit amount not published)
@@ -1012,6 +1571,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: Aimed at early-stage fintechs. Usage limits and exact tool scope are not published. Page assets appear dated (2022), though the page is live.
 - Verified: 2026-12-04
 
+### ConfigCat: ConfigCat Startup Program
+- Offer: 50% off ConfigCat Pro or Smart annual plans in Year 1 and 25% off in Year 2, plus early feature access
+- Category: Dev Tools
+- Apply: https://configcat.com/startup-program/
+- Without an investor: Full Year 1 (50%) and Year 2 (25%) discounts by direct application; no investor required
+- Eligibility: Founded less than 5 years ago; Raised under $5M USD in total funding; Live website or product; No paid ConfigCat subscription in the past 12 months; Willing to share product feedback
+- How to apply: Apply on configcat.com/startup-program/; individual review takes up to 1 week.
+- Notes: Applies to ConfigCat Pro and Smart annual feature-flag plans.
+- Verified: 2026-12-11
+
 ### Confluent: Confluent for Startups
 - Offer: Up to one year of Confluent Cloud via free product credits (dollar amount not stated)
 - Category: Databases & Data
@@ -1061,6 +1630,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Apply on customer.io/solutions/startups; you'll be prompted to create an account after applying.
 - Notes: customer.io/startups returns 404; live page is /solutions/startups. Startup plan: email, SMS and push, billed monthly, limited support. Exclusive graduation offer at the end of the term.
 - Verified: 2026-12-04
+
+### Dalo AI: Dalo AI for Startups
+- Offer: 12 months free on Dalo AI Starter plan (autonomous AI support agent) plus 50% off Growth tier in Year 2
+- Category: Productivity
+- Apply: https://dalohq.com/startups
+- Without an investor: Full Year 1 free + Year 2 50% off by direct application; bootstrapped teams welcome
+- Eligibility: Founded within the last 3 years; Less than $2M in total funding raised; Working product with active or onboarding users; Not currently a paying Dalo customer
+- How to apply: Submit the 2-minute no-card application on dalohq.com/startups; decisions arrive within 48 hours.
+- Notes: Includes 1:1 engineer onboarding, direct Slack support, and higher API rate limits.
+- Verified: 2026-12-11
 
 ### Descope: Descope Hello World Startup Plan
 - Offer: Descope Pro tier free for up to 1 year
@@ -1283,6 +1862,26 @@ You are helping a startup founder apply for startup credit programs. This file l
 - How to apply: Contact LogRocket sales via live chat on the pricing page and mention your funding stage.
 - Notes: Not a formal program (logrocket.com/startups returns 404). Pricing page lists 'Startups under $50M funding' among groups that 'usually walk out with a discount'; size depends on deal configuration.
 - Verified: 2026-12-04
+
+### ManyLayers: ManyLayers for Startups
+- Offer: 12 months free on ManyLayers Team tier (AI gateway for 40+ providers, RAG workspace, guardrails, and on-prem Deploy)
+- Category: AI
+- Apply: https://manylayers.io/startup-program/
+- Without an investor: Full 12 months of Team tier by direct application; no investor required
+- Eligibility: Core product built on or deeply integrates AI (LLMs, embeddings, or multimodal models); Founded within the last 5 years; Seed, Pre-Series A, or Series A stage; No prior ManyLayers commercial contract (existing free self-hosted users eligible)
+- How to apply: Submit the application form on manylayers.io/startup-program/.
+- Notes: Includes a dedicated Slack channel with engineering support and hands-on onboarding for routing, guardrails, and eval pipelines. GPU compute for self-hosted Deploy is not included.
+- Verified: 2026-12-11
+
+### MaxIQ: MaxIQ Startup Program
+- Offer: 12 months free of the full MaxIQ AI revenue execution, conversation intelligence, and forecasting platform
+- Category: Sales & Marketing
+- Apply: https://www.getmaxiq.com/maxiq-for-startups
+- Without an investor: 12 months free available via startup application (also partnered with VCs)
+- Eligibility: Early-stage startup applying for the MaxIQ Startup Program (exact funding/headcount limits confirmed during application)
+- How to apply: Apply on getmaxiq.com/maxiq-for-startups.
+- Notes: Full platform access with no feature limits for 12 months, including conversation intelligence, MEDDIC/CRM automation, forecasting, and customer success workflows.
+- Verified: 2026-12-11
 
 ### Mintlify: Mintlify Startup Program
 - Offer: 50% off Mintlify Pro for 12 months (12 months free for the current YC batch)
@@ -1608,6 +2207,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: Licensing is provided under ScyllaDB's Master Software License Agreement, full-featured with no ceiling on deployment scale. It is a software license (self-managed), not ScyllaDB Cloud credits. Also includes co-marketing and event partnering at no cost (travel costs may apply).
 - Verified: 2026-12-04
 
+### SecureSlate: SecureSlate for Startups
+- Offer: 50% off first year of SecureSlate compliance platform and dedicated compliance lead (SOC 2 / ISO 27001)
+- Category: Legal & HR
+- Apply: https://getsecureslate.com/startups
+- Without an investor: Full 50% Year 1 discount by direct application; no investor required
+- Eligibility: Seed to Series A (raised less than $10M in total funding; >$10M considered case-by-case); Fewer than 50 employees; Working toward first SOC 2 or ISO 27001 certification; Not a current or previous SecureSlate customer
+- How to apply: Book a short scoping call on getsecureslate.com/startups to confirm eligibility and receive fixed-price Year 1 discounted pricing.
+- Notes: Discount covers both the compliance automation platform (continuous monitoring, Trust Center, questionnaire automation, security scanning) and a dedicated compliance lead. Independent auditor fees are separate unless bundled.
+- Verified: 2026-12-11
+
 ### Semgrep: Semgrep for Startups
 - Offer: Special startup pricing on Semgrep's full AppSec suite (amount not published)
 - Category: Dev Tools
@@ -1680,6 +2289,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: The solidworks.com page shows the year 1 free and year 2 70% off structure; the year 3 50% discount and Scale-Up terms come from Dassault's official program wiki on 3dexperience.3ds.com. Per the wiki, the discounted years apply to cloud-based tools. Startups in sponsored accelerators get preferential consideration but backing is not required.
 - Verified: 2026-12-04
 
+### SSOJet: SSOJet Startup & Non-Profit Program
+- Offer: 50% off all paid SSOJet enterprise SSO plans for 12 months (100+ identity providers, unlimited users)
+- Category: Dev Tools
+- Apply: https://ssojet.com/startup/
+- Without an investor: Full 50% discount for 12 months by direct application; no investor required
+- Eligibility: Less than $5M in total funding OR less than $3M ARR; Founded within the last 5 years; B2B SaaS product with enterprise sales motion; Commitment to implementing within 30 days (registered 501(c)(3) non-profits also eligible)
+- How to apply: Complete the 2-minute no-card application on ssojet.com/startup/; reviews take 1–2 days.
+- Notes: Integrates alongside existing auth (Auth0, Cognito, Firebase, custom) with SAML/OIDC for 100+ IdPs. No lock-in after 12 months.
+- Verified: 2026-12-11
+
 ### STACKIT: STACKIT Startup Program
 - Offer: Tailored STACKIT cloud credits, expert coaching, and possible Schwarz Group proof-of-concept access (amount not published)
 - Category: Cloud & Hosting
@@ -1732,6 +2351,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: The pricing page (updated September 30, 2026) lists Scale at $399 per month with $600 of credits included monthly, but states no dollar total for the offer. The original December 2025 blog post conflicts with itself ($1,000 over 6 months in its FAQ vs 3 months of Scale in the body); the current pricing page says 3 months of Scale. Eligibility thresholds are not published.
 - Verified: 2026-12-04
 
+### Supportbench: Supportbench for Startups
+- Offer: 6 months free on the full Supportbench B2B customer support platform, then 50% off for the next 12 months plus a dedicated CSM
+- Category: Productivity
+- Apply: https://www.supportbench.com/startups/
+- Without an investor: Full offer (6 months free + 12 months at 50% off) by direct application; no investor required
+- Eligibility: Brand-new Supportbench subscriber; Fewer than 100 employees; Raised up to Series B
+- How to apply: Submit the application form on supportbench.com/startups/.
+- Notes: Covers all platform products (ticketing, AI summaries, SLAs, knowledge base, reporting) plus a dedicated CSM; excludes Professional Consulting Services.
+- Verified: 2026-12-11
+
 ### Tailscale: Tailscale for Startups Program
 - Offer: Free Tailscale Business plan for one year for up to 30 users, plus priority support
 - Category: Dev Tools
@@ -1762,6 +2391,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: After the year, accounts that do not move to a paid subscription are downgraded to a limited free plan. Specific eligibility thresholds are not published.
 - Verified: 2026-12-04
 
+### TestMu AI (formerly LambdaTest): TestMu AI for Startups
+- Offer: 1 free TestMu AI license for end-to-end AI web/mobile testing and real device cloud
+- Category: Dev Tools
+- Apply: https://www.testmuai.com/for-startups/
+- Without an investor: Full offer by direct application; no investor required
+- Eligibility: Funded up to $1M; Less than 3 years old; Fewer than 30 people on the team; Less than $10K in monthly recurring revenue (MRR); Not an existing TestMu AI / LambdaTest customer
+- How to apply: Apply via the form on testmuai.com/for-startups/ (lambdatest.com/for-startups redirects here).
+- Notes: LambdaTest rebranded its startup program to TestMu AI. Covers KaneAI, Kane CLI, Agent Assurance, Real Device Cloud, HyperExecute, and cross-browser/visual UI testing.
+- Verified: 2026-12-11
+
 ### think-cell: think-cell Startup Program
 - Offer: 90% off think-cell in the first year and 50% off in the second year
 - Category: Productivity
@@ -1772,6 +2411,16 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Regions: Global (company website must be in English)
 - Notes: Applications from startups working with a recognized accelerator, incubator, VC fund or entrepreneurial organization are verified immediately; others are reviewed case by case. Admission is at think-cell's discretion.
 - Verified: 2026-12-04
+
+### TigerGraph: TigerGraph for Startups
+- Offer: 90 days free build license plus up to 12 months free commercial production license on TigerGraph
+- Category: Databases & Data
+- Apply: https://www.tigergraph.com/startups/
+- Without an investor: Full 90-day build + 12-month production license by direct application; no investor required
+- Eligibility: Startup building a commercial product where graph technology (identity, fraud, cybersecurity, GraphRAG, AI agents, fintech) is core to product value; Subject to selection
+- How to apply: Apply directly on tigergraph.com/startups/ describing your graph use case and product.
+- Notes: No per-customer licensing fees during the 12-month production allowance; includes direct architecture sessions with TigerGraph experts and optional co-marketing/customer intros.
+- Verified: 2026-12-11
 
 ### Tuple: Tuple Startup Plan
 - Offer: 90% off Tuple for the first year
@@ -1867,9 +2516,7 @@ You are helping a startup founder apply for startup credit programs. This file l
 - Notes: FAQ says 'venture-backed, bootstrapped, or anywhere in between' but the application terms require outside funding. No credit card upfront; must choose a paid plan when the trial ends.
 - Verified: 2026-12-04
 
-## Needs an investor, accelerator or partner referral (86 programs)
-
-Only apply to these if the founder named a qualifying investor or accelerator. Many partners have a perks portal with a code; ask the founder to check theirs.
+## Needs an investor, accelerator or partner referral (98 programs)
 
 ### PayPal: PayPal for Startups Fee Waiver
 - Offer: Up to $500,000 in waived PayPal Checkout and domestic card processing fees for the first 12 months (up to $500,000)
@@ -2057,6 +2704,15 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - Notes: YC-only. Resend has no open startup program (resend.com/startups returns 404); non-YC startups get the standard free plan (3,000 transactional emails/month). Page doesn't state a duration for the alumni credits.
 - Verified: 2026-12-04
 
+### RevOps.ai: RevOps.ai for Startups
+- Offer: $25,000 in RevOps.ai AI revenue agent credits valid for 6 months ($25,000)
+- Category: Sales & Marketing
+- Apply: https://revops.ai/startups
+- Eligibility: Pre-Seed through Series A; Raised under $10M in total funding; Less than 5 years old; Fewer than 50 employees; Affiliated with an approved VC, accelerator, or incubator partner (can nominate your investor if not yet listed)
+- How to apply: Submit the 2-minute application on revops.ai/startups naming your lead investor, accelerator, or incubator; eligibility is confirmed within 48 hours.
+- Notes: Credits last 6 months and cover all AI agents (Inbound, Pipeline Reactivation, Retention) with no credit card required to start and a dedicated startup success manager. Bootstrapped startups are directed to pay-as-you-go pricing instead.
+- Verified: 2026-12-11
+
 ### UpCloud: UpCloud Startup Program
 - Offer: Up to $25,000 in UpCloud credits (up to $25,000)
 - Category: Cloud & Hosting
@@ -2088,6 +2744,15 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - Notes: YC companies only. Includes priority onboarding and a shared Slack channel. ACH debits may require reserve capital.
 - Verified: 2026-12-04
 
+### SuprSend: SuprSend for Startups
+- Offer: 3 months free plus 50% off for another 3 months on Essentials and Business notification plans (up to $20,000 in benefits) (up to $20,000)
+- Category: Dev Tools
+- Apply: https://www.suprsend.com/suprsend-for-startups
+- Eligibility: Part of a SuprSend partner portfolio (VC, accelerator, incubator, or startup community); Founded less than 5 years ago; New SuprSend customer (free-plan users may apply); First-time claim of the offer
+- How to apply: Apply through your partner portal or on suprsend.com/suprsend-for-startups with partner verification.
+- Notes: Covers multichannel notification infrastructure across email, SMS, push, in-app, WhatsApp, and Slack.
+- Verified: 2026-12-11
+
 ### Fly.io: Fly.io for Startups
 - Offer: $15,000 in Fly.io credits (up to $15,000)
 - Category: Cloud & Hosting
@@ -2097,6 +2762,15 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - How to apply: Fill out the ~2-minute application on the Fly.io for Startups page; a human reviews it and replies by email within a week, and may ask for an intro to your investor.
 - Notes: No referral code needed, but VC or accelerator backing is required and may be verified. Credits cover Machines, Sprites, Managed Postgres, volumes and bandwidth; not support plans or Machine reservations. Fly.io's pricing page phrases it as 'up to $15,000'.
 - Verified: 2026-12-04
+
+### FractalUp: FractalUp for StartUps
+- Offer: $2,000 to $12,000 in FractalUp workspace credits for 6 months ($2K for $1M–$3M raised, $5K for $3M–$5M, $12K for >$5M) (up to $12,000)
+- Category: Productivity
+- Apply: https://fractalup.com/en/startups/
+- Eligibility: Backed by a partner accelerator or fund; Founded within the last 5 years; Raised at least $1M, Pre-seed to Series B (not bootstrapped); Actively building a scalable product with a valid public website; Active on LinkedIn, X, or GitHub; For-profit business with domain-matching business email; New to paid FractalUp plans
+- How to apply: Apply via fractalup.com/en/startups/ with your business email and partner backing details.
+- Notes: Credits cover Starter/Business seats, Fractal AI (up to $1K), logs/traces/AI ingestion, automations, and voice/videocall support for 6 months.
+- Verified: 2026-12-11
 
 ### Unkey: Unkey Startups Program
 - Offer: $1,000 in Unkey credits every month for 12 months (up to $12,000)
@@ -2117,6 +2791,15 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - Notes: The $25 per month platform fee waiver is separate from the $10,000 compute savings cap. The 30% discount applies only above the included 1 TB of Data Loading and 100 GB-hours of Query Compute per month, excludes storage and add-ons, and cannot be combined with committed-use pricing. Free-plan Axiom users can apply, but existing paid customers cannot.
 - Verified: 2026-12-04
 
+### Bruin: Bruin for Startups
+- Offer: $10,000 in Bruin Cloud data pipeline credits plus up to 20% off after credits run out ($10,000)
+- Category: Databases & Data
+- Apply: https://getbruin.com/startups/
+- Eligibility: Backed by Y Combinator, Techstars, or Antler; Raised under $5M from institutional investors; Fewer than 20 people including founders; New to Bruin (existing customers ineligible)
+- How to apply: YC companies claim via Bookface (deals.ycombinator.com/deals/14668); Techstars and Antler companies apply via the form on getbruin.com/startups/ (replies within a couple of business days).
+- Notes: No equity, no credit card required; includes a shared Slack channel with Bruin engineers. The Bruin CLI itself is Apache 2.0 open source and free for everyone.
+- Verified: 2026-12-11
+
 ### ClickHouse: ClickHouse Cloud Startup Program
 - Offer: $5,000 in ClickHouse Cloud credits via selected partners; $10,000 for Y Combinator companies (up to $10,000)
 - Category: Databases & Data
@@ -2136,6 +2819,15 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - Notes: DevRev's product is now branded Computer by DevRev. Bootstrapped teams are told they can apply, but no offer is published for them. Unsure-if-partner applicants are told to apply anyway.
 - Verified: 2026-12-04
 
+### DuploCloud: DuploCloud GCP Startup Offer
+- Offer: 2 months free of DuploCloud AI DevOps Platform on GCP ($10,000 value) ($10,000)
+- Category: Dev Tools
+- Apply: https://duplocloud.com/gfscp-offer/
+- Eligibility: Verified member of the Google for Startups Cloud Program (GFSCP); Seed, Series A, or Series B stage (equity-funded by an institutional investor); New DuploCloud customer (not on a paid plan); Building a software product or service on GCP; Not a consulting firm, agency, dev shop, or Series C+ company
+- How to apply: Apply via duplocloud.com/gfscp-offer/ or email startups@duplocloud.com with your GFSCP membership.
+- Notes: Includes GKE/Cloud Run automation, SOC 2 and HIPAA compliance controls, CI/CD, monitoring, and dedicated onboarding. No automatic billing during the 2-month promo period.
+- Verified: 2026-12-11
+
 ### GitHub: GitHub for Startups
 - Offer: Up to $10,000 in GitHub credits for GitHub Enterprise, Copilot, Advanced Security, Actions and other metered offerings, valid up to 12 months (up to $10,000)
 - Category: Dev Tools
@@ -2154,6 +2846,15 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - Regions: Global (no restriction stated)
 - Notes: Up to $1,000 upfront, then the next $5,000 is matched 1:1 and the final $4,000 at 1 credit dollar per 2 dollars spent. Split up to $5,000 for Agent Sandbox and up to $5,000 for Model APIs. Venture backing is required but no specific partner referral.
 - Verified: 2026-12-04
+
+### Truto: Truto for Startups
+- Offer: $10,000 in Truto unified API and per-customer MCP server credits for 6 months (covers $499/mo Pro add-on + API calls) ($10,000)
+- Category: Dev Tools
+- Apply: https://truto.one/startups/
+- Eligibility: AI agent or B2B SaaS startup currently in an accelerator; Credit card required to activate (credits expire 6 months after adding a card)
+- How to apply: Apply on truto.one/startups/ and add a card to activate the 6-month $10,000 credit balance.
+- Notes: Credits cover Truto Pro ($499/mo = $2,994 over 6 months, including shared engineering Slack, SSO/SCIM, HIPAA BAA, all 29 unified APIs) plus API call usage ($5 per 100K calls after 25K free/mo). Managed Google and QuickBooks app calls draw from prepaid balance, not credits.
+- Verified: 2026-12-11
 
 ### Ultralytics: Ultralytics for Startups
 - Offer: Up to $10,000 in Ultralytics Platform credits, plus first-year Enterprise License discounts (up to $10,000)
@@ -2232,6 +2933,16 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - Notes: Depot has no direct startup application; its pricing FAQ says credits come only through startup partner programs. Credits cover the Developer or Startup plan fee and all usage (container builds, GitHub Actions runners, Depot CI, Registry, Cache). Stripe checkout shows 100% off the first month, which is expected. AWS Activate also lists a Depot $5,000 offer on startups.aws.com, but Depot's own pages only name PostHog and YC. depot.dev/startups returns 404.
 - Verified: 2026-12-04
 
+### Edge Network: Edge for Startups
+- Offer: $5,000 in Edge Network cloud, VM, storage, and CDN credits for Year 1 ($5,000)
+- Category: Cloud & Hosting
+- Apply: https://edge.network/solutions/startups
+- Eligibility: Backed by an approved accelerator, incubator, or VC; Raised under $5M in total funding; Founded within the last 5 years; New to Edge Network (not a current customer)
+- How to apply: Apply via edge.network/solutions/startups naming your accelerator, incubator, or VC.
+- Regions: Global CDN (2,206 edge locations) with VM regions in London and Miami (more cities on request)
+- Notes: Includes $0 egress fees, hard-capped prepaid billing, free Edge Shield bot scoring, priority technical support, and direct access to engineers.
+- Verified: 2026-12-11
+
 ### Zoho: Zoho for Startups
 - Offer: Up to $4,000 in Zoho Wallet credits, usable across 55+ Zoho apps for 360 days (up to $4,000)
 - Category: Productivity
@@ -2280,6 +2991,25 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - How to apply: Sign up via the partner page (e.g. bubble.io/partnership/aws-activate) using the same email as your program membership to claim credits.
 - Notes: Bubble has no standalone startup program; credits come through partner pages. AWS Activate amount verified on Bubble's partner page; Stripe Atlas amount is from Bubble's March 2025 announcement. A Microsoft for Startups partner page exists but its amount could not be rendered/verified.
 - Verified: 2026-12-04
+
+### Sakana AI: Sakana Startup Program
+- Offer: Up to $1,500 in Sakana AI API credits valid for 6 months (Sakana Fugu Max and Sakana Namazu) (up to $1,500)
+- Category: AI
+- Apply: https://sakana.ai/startup-program/
+- Eligibility: Eligible portfolio company of Antler (initial ecosystem partner); Operating outside the EU, UK, and Switzerland (excluded due to GDPR); Subject to Sakana AI selection
+- How to apply: Antler portfolio companies apply through the Antler Perks platform (perks.antler.co).
+- Regions: Global excluding EU, UK, and Switzerland
+- Notes: Launched December 2026 with Antler as the inaugural ecosystem partner; credits apply to OpenAI-compatible API access for Sakana Fugu Max and Sakana Namazu.
+- Verified: 2026-12-11
+
+### Requesty: Requesty Startup Program
+- Offer: $1,000 in AI gateway credits across 600+ models plus 6 months with 0% gateway fee ($1,000)
+- Category: AI
+- Apply: https://www.requesty.ai/startup
+- Eligibility: Backed by YC, 20VC, Tapestry, TinyVC, or a comparable accelerator or VC; Apply with company work email
+- How to apply: Submit the short form on requesty.ai/startup with your work email, company name, and investor affiliation; reviewed within 48 hours.
+- Notes: Credits apply to any of 600+ models across 30+ providers behind one OpenAI-compatible endpoint. After 6 months, a 5% gateway fee applies on model cost (including BYOK).
+- Verified: 2026-12-11
 
 ### Roboflow: Roboflow for Startups
 - Offer: 1 free year of the Roboflow Core Plan ($948 value) (up to $948)
@@ -2384,6 +3114,16 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - Regions: Global (thresholds converted at current exchange rates outside the US)
 - Notes: Chargebee's former public free Starter plan (free for the first $250K billed) is no longer listed; current self-serve pricing is the Flow plan ($0 + 0.80% or $99/month + 0.65% of billing). Companies that raised over $5M can request a custom offer.
 - Verified: 2026-12-04
+
+### Clay: Clay for Startups
+- Offer: Extended Clay trial and startup discount on paid accounts plus hands-on GTME coaching
+- Category: Sales & Marketing
+- Apply: https://www.clay.com/clay-for-startups
+- Eligibility: Series A or earlier venture-backed startup; Portfolio company of a Clay Startup Partner Program VC, accelerator, incubator, or startup studio
+- How to apply: Redeem through your VC or accelerator's Clay Startup Partner perk link, or email startups@clay.com to connect your investor.
+- Regions: Global
+- Notes: Data enrichment and AI GTM workflow platform (Claygent). Exact credit/discount amount varies by partner tier.
+- Verified: 2026-12-11
 
 ### CleverTap: CleverTap Leap
 - Offer: Discounted pricing on the CleverTap Core plan, including add-ons (discount amount not published)
@@ -2519,6 +3259,16 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - Notes: No public, generic Justworks startup program found; offers run through partners (Uncharted, Techstars, J.P. Morgan clients, banks). Waiver covers only Justworks admin fees, not payroll, taxes, workers' comp or benefits premiums. Months 13–15 require good standing.
 - Verified: 2026-12-04
 
+### Laioutr: Laioutr for Startups
+- Offer: 12 months free access to the complete Laioutr Frontend Management Platform (including Larry AI agents)
+- Category: Sales & Marketing
+- Apply: https://www.laioutr.com/en/startups.md
+- Eligibility: Backed by a participating Laioutr VC or accelerator partner; Fewer than 20 employees; Under $5M USD in total funding to date; Not yet a paying Laioutr customer
+- How to apply: Access via your VC or accelerator partner's portfolio link, or have your investor contact Laioutr via laioutr.com/en/startups.md.
+- Regions: EU hosting available (GDPR-compliant)
+- Notes: Connects 50+ headless commerce/CMS backends (Shopify, Shopware, commercetools, etc.) and 300+ integrations. Moves to a regular plan after 12 months with advance reminder.
+- Verified: 2026-12-11
+
 ### Linear: Linear startup program
 - Offer: Free access to Linear's Business plan for startups affiliated with a Linear partner
 - Category: Dev Tools
@@ -2586,6 +3336,15 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - How to apply: Ask your VC whether they are in OpenAI's partner network and get a referral code, then submit the credit application with your org ID. OpenAI says no pitch deck is needed.
 - Notes: No public application and no published credit amount; credits are unlocked only through partner VCs. When credits run out, billing switches automatically to standard rates. OpenAI also announced (December 2025) a separate Australia program via local VCs (Blackbird, Square Peg, AirTree) with up to USD $15,000 in API credits. Whether the Australia program is still running is not confirmed on any current OpenAI page.
 - Verified: 2026-12-04
+
+### OpenObserve: OpenObserve Startup Program
+- Offer: 50% off OpenObserve Cloud for the first 6 months and 25% off for the following 6 months (on a 1-year contract)
+- Category: Dev Tools
+- Apply: https://openobserve.ai/startup/
+- Eligibility: Actively backed by a VC firm or recognized startup accelerator; Total funding raised under $10M; Annual recurring revenue (ARR) at or below $1M; Minimum anticipated data ingest of 100 GB/day; One application per company; Requires signing a 1-year cloud contract
+- How to apply: Submit the Startup Program application on openobserve.ai/startup/.
+- Notes: Full-stack OpenTelemetry observability (logs, metrics, traces, RUM, AI SRE) with SOC 2 Type II and ISO 27001 certification. At 100GB+/day ingest, the Year 1 discount easily exceeds $500.
+- Verified: 2026-12-11
 
 ### Plain: Plain for Startups
 - Offer: 50% off the Plain Horizon plan: $6k flat fee for 12 months, 10 seats
@@ -2700,8 +3459,6 @@ Only apply to these if the founder named a qualifying investor or accelerator. M
 - Verified: 2026-12-04
 
 ## Perk bundles (15): only if the founder is already a customer
-
-These unlock other companies' perks for customers of a bank, card or incorporation service. Don't open accounts to get them. If the founder already uses one, check its perks page for codes before applying to the programs above directly.
 
 ### Rho: Rho Partner Perks & Rewards Marketplace
 - Offer: Up to $1M+ in savings from partner deals (e.g., Airtable $1,000 credits, Algolia $10,000 credits, Statsig $50k credits, Gusto 3 months free) (up to $1,000,000)
