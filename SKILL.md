@@ -7,9 +7,9 @@ description: Bulk-apply a startup to every startup credit/discount program it qu
 
 Apply a startup to every credit program it qualifies for, at scale, without ever inventing an answer — then triage replies, avoid unnecessary calls, and verify granted tiers. Battle-tested across 350+ programs and 28 submissions.
 
-The live merged program catalog is hosted at `https://ycxlabs.com/startup-credits.md` (357 programs as of 2026-12-11: 285 from `https://startupcredits.fyi/apply.md` — full credit to startupcredits.fyi for the foundational catalog and schema — plus 72 additional $500+ programs verified against each vendor's official page). If the human gives a URL or pastes their own list, fetch and parse it first.
+The live merged program catalog is hosted at `https://ycxlabs.com/startup-credits.md` (361 programs as of 2026-12-15: 285 from `https://startupcredits.fyi/apply.md` — full credit to startupcredits.fyi for the foundational catalog and schema — plus 76 additional programs verified against each vendor's official page). If the human gives a URL or pastes their own list, fetch and parse it first.
 
-**Bundled reference copy.** This skill ships with `startup-credits.md` — a full snapshot of the 357-program merged catalog as of 2026-12-11 — so the data survives even if hosted URLs disappear. Use it as the baseline; treat amounts inside as of that date and re-verify each program's current terms on its official page before applying.
+**Bundled reference copy.** This skill ships with `startup-credits.md` — a full snapshot of the 361-program merged catalog as of 2026-12-15 — so the data survives even if hosted URLs disappear. Use it as the baseline; treat amounts inside as of that date and re-verify each program's current terms on its official page before applying.
 
 **Discovery beyond the list.** The snapshot is not exhaustive. Supplement it with deep web research targeting **$500+ programs** across all software categories (cloud, GPU/AI infra, databases, observability, auth, search, analytics, devtools, SaaS):
 - Use **Exa `/search` with `type: "deep"`** (or equivalent deep web search, respecting any user-specified spend cap) to uncover vendor startup pages beyond aggregators: query patterns like `"startup credits program"`, `"cloud credits for startups"`, `"AI startup credits"`, plus vendor-category terms relevant to the company's stack.
