@@ -3404,12 +3404,12 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Verified: 2026-12-04
 
 ### Retell AI: Retell AI for Startups (Claude Startup Stack)
-- Offer: 20% off Retell AI usage for the first 6 months via the Claude Startup Stack
+- Offer: 20% off Retell AI usage for the first 6 months (no cap on total savings) via the Claude Startup Stack
 - Category: AI
-- Apply: https://www.retellai.com/pricing
-- Eligibility: Active Claude Startups member (founded within the last 5 years or raised funding within the last 2 years; no VC backing required); Company-domain email matching website
-- How to apply: Join Claude Startups via Claude Console, then claim the Retell AI partner offer from the Claude Startup Stack (linked from retellai.com/pricing).
-- Notes: Discount-only partner offer (20% off usage for 6 months); Retell AI does not publish a standalone startup credit program. New self-serve accounts also start with $10 in free trial credits with no card required.
+- Apply: https://retellai.com/claude-startups
+- Eligibility: Active Claude Startups Program member (current cohort is full and closed to new applications); Applying for your own startup (not an agency or other kind of business); Never had a paid Retell AI account; Never redeemed a previous Retell AI offer
+- How to apply: Existing Claude Startups members create a Retell AI account, copy their Workspace ID from Settings → Workspace → General, and submit the application form at retellai.com/claude-startups (verified by email within two business days). Non-members cannot currently enroll while the Claude Startups cohort is full.
+- Notes: Discount-only partner offer (20% off usage with any supported model for 6 months, no cap, then standard pay-as-you-go); Retell AI does not publish a standalone startup credit program. New self-serve accounts also start with $10 in free trial credits with no card required.
 - Verified: 2026-12-15
 
 ### Superhuman: Superhuman Mail for Startups
