@@ -1,6 +1,6 @@
 # Startup Credits: instructions for AI agents
 
-You are helping a startup founder apply for startup credit programs. This file lists 357 programs, verified against each official page (latest check 2026-12-11): 285 programs from [startupcredits.fyi](https://startupcredits.fyi/apply.md) (full credit to startupcredits.fyi for the foundational catalog and schema; original machine-readable version at https://startupcredits.fyi/deals.json) plus 72 additional programs ($500+ across all software categories) discovered via Exa deep search and verified against each vendor's official program page on 2026-12-11.
+You are helping a startup founder apply for startup credit programs. This file lists 361 programs, verified against each official page (latest check 2026-12-15): 285 programs from [startupcredits.fyi](https://startupcredits.fyi/apply.md) (full credit to startupcredits.fyi for the foundational catalog and schema; original machine-readable version at https://startupcredits.fyi/deals.json) plus 76 additional programs verified against each vendor's official program page (72 via Exa deep search on 2026-12-11 and 4 from the Brex 25 on 2026-12-15).
 
 Hosted at: https://ycxlabs.com/startup-credits.md
 
@@ -21,7 +21,7 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 4. **Confirm, then submit.** Before submitting anything, show one summary of every application you filled (program, key answers, anything left blank). Submit all of them when the founder says go.
 5. **Report.** At the end, list what was submitted, what's pending (and why), and any follow-ups such as "check your inbox for a verification email from AWS".
 
-## Apply directly (244 programs, no investor needed)
+## Apply directly (246 programs, no investor needed)
 
 ### ComputeSphere: ComputeSphere for Startups
 - Offer: Up to $150,000 in ComputeSphere cloud hosting credits for 12 months (up to $150,000)
@@ -1489,6 +1489,16 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Notes: Not free. Benchling describes it as a fraction of standard enterprise pricing but publishes no price. Aimed at early-stage biotech R&D teams.
 - Verified: 2026-12-04
 
+### Blacksmith: Blacksmith Startup Discount
+- Offer: Custom startup discount on Blacksmith GitHub Actions CI runners (discount amount not published), on top of 3,000 free min/mo
+- Category: Dev Tools
+- Apply: https://www.blacksmith.sh/pricing
+- Without an investor: Full startup discount available directly after signing up; no investor or partner required
+- Eligibility: Fewer than 100 employees; Less than $50 million raised; Less than 5 years in business
+- How to apply: Sign up for a Blacksmith account (no credit card required for the 3,000 free min/mo allowance), then reach out to the Blacksmith team to request the startup discount.
+- Notes: Discount-only offer (exact percentage not published on the pricing page), on top of Blacksmith's 3,000 free x64 2-vCPU minutes per month per organization.
+- Verified: 2026-12-15
+
 ### Braintrust: Braintrust for startups
 - Offer: 6–12 months of the Pro plan, office hours and startup events
 - Category: AI
@@ -1769,6 +1779,16 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Eligibility: New Help Scout customer; Incorporated tech startup less than two years old; Under $1 million in annual recurring revenue (ARR)
 - How to apply: Click 'Apply now' on helpscout.com/startups.
 - Verified: 2026-12-04
+
+### HeyReach: HeyReach Early Stage Program
+- Offer: Heavily discounted Early Stage plan for LinkedIn outreach (exact discounted rate not published)
+- Category: Sales & Marketing
+- Apply: https://www.heyreach.io/pricing
+- Without an investor: Direct qualification-based application; no investor or partner required
+- Eligibility: Under $250,000 ARR; Fewer than 5 people on the team; Not yet a HeyReach customer
+- How to apply: Apply via the Early stage program section on heyreach.io/pricing (or the Early Stage application link in the HeyReach Help Center).
+- Notes: Discount-only offer (exact discounted price is not published publicly). HeyReach also offers a 14-day free trial with no credit card required.
+- Verified: 2026-12-15
 
 ### Huawei Cloud: Huawei Cloud Startup Program
 - Offer: Minimum 5,000 Huawei Cloud cash-credit voucher on approval, with the option to apply for up to 150,000 (currency not stated on the page)
@@ -2516,7 +2536,7 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Notes: FAQ says 'venture-backed, bootstrapped, or anywhere in between' but the application terms require outside funding. No credit card upfront; must choose a paid plan when the trial ends.
 - Verified: 2026-12-04
 
-## Needs an investor, accelerator or partner referral (98 programs)
+## Needs an investor, accelerator or partner referral (100 programs)
 
 ### PayPal: PayPal for Startups Fee Waiver
 - Offer: Up to $500,000 in waived PayPal Checkout and domestic card processing fees for the first 12 months (up to $500,000)
@@ -2942,6 +2962,15 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Regions: Global CDN (2,206 edge locations) with VM regions in London and Miami (more cities on request)
 - Notes: Includes $0 egress fees, hard-capped prepaid billing, free Edge Shield bot scoring, priority technical support, and direct access to engineers.
 - Verified: 2026-12-11
+
+### Manus: Manus for Startups
+- Offer: 6 months of Manus Team for up to 20 seats, valued at $4,800 (up to $4,800)
+- Category: AI
+- Apply: https://manus.im/startups
+- Eligibility: Less than 5 years old; Raised between $500,000 and $50 million in total equity; Supported by a partner VC firm or accelerator (currently VC partner referral link only while open applications are paused); New Manus users (existing users can email startups@manus.ai for alternative perks)
+- How to apply: Ask your lead investor for a Manus partner referral link and apply through that link (open applications at manus.im/startups are currently paused); eligible existing Manus users can email startups@manus.ai.
+- Notes: Provides 6 months of Manus Team subscription for up to 20 seats (valued at $4,800). Existing Manus users are eligible for alternative perks via startups@manus.ai.
+- Verified: 2026-12-15
 
 ### Zoho: Zoho for Startups
 - Offer: Up to $4,000 in Zoho Wallet credits, usable across 55+ Zoho apps for 360 days (up to $4,000)
@@ -3373,6 +3402,15 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Regions: India
 - Notes: Headline says INR 1 crore but the page FAQ says up to INR 30 lakhs in benefits; amounts carry asterisks. Free payments figures appear to be GMV volume, not fee value. Bootstrapped startups are not listed as eligible.
 - Verified: 2026-12-04
+
+### Retell AI: Retell AI for Startups (Claude Startup Stack)
+- Offer: 20% off Retell AI usage for the first 6 months (no cap on total savings) via the Claude Startup Stack
+- Category: AI
+- Apply: https://retellai.com/claude-startups
+- Eligibility: Active Claude Startups Program member (current cohort is full and closed to new applications); Applying for your own startup (not an agency or other kind of business); Never had a paid Retell AI account; Never redeemed a previous Retell AI offer
+- How to apply: Existing Claude Startups members create a Retell AI account, copy their Workspace ID from Settings → Workspace → General, and submit the application form at retellai.com/claude-startups (verified by email within two business days). Non-members cannot currently enroll while the Claude Startups cohort is full.
+- Notes: Discount-only partner offer (20% off usage with any supported model for 6 months, no cap, then standard pay-as-you-go); Retell AI does not publish a standalone startup credit program. New self-serve accounts also start with $10 in free trial credits with no card required.
+- Verified: 2026-12-15
 
 ### Superhuman: Superhuman Mail for Startups
 - Offer: One year free on the Superhuman Mail Business plan for up to 5 seats
