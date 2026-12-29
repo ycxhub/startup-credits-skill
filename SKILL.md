@@ -24,11 +24,11 @@ The live merged program catalog is hosted at `https://ycxlabs.com/startup-credit
   - Eligibility: <Semicolon-separated atomic criteria: founding age; funding cap; stage; headcount; geography; new-customer rule; partner requirement; card requirement>
   - How to apply: <Concrete steps>
   - Regions: <Geographic scope, if restricted>
-  - Expires: <YYYY-MM-DD — required for entries in the Limited-Time & Seasonal Offers section>
+  - Expires: <YYYY-MM-DD, or Unknown (re-verify weekly) when the official page omits an end date — required for entries in the Limited-Time & Seasonal Offers section>
   - Notes: <Offer structure (upfront credits vs spend-matched/discount), expiry, caveats>
   - Verified: YYYY-MM-DD
   ```
-  Keep `- Eligibility:` strictly semicolon-separated and specific — it drives automated filtering by founding age, funding raised, stage, headcount, and region. Place time-bound promos under the separate dated `## Limited-Time & Seasonal Offers` section (sorted by soonest expiry first) and prune expired entries on every weekly run.
+  Keep `- Eligibility:` strictly semicolon-separated and specific — it drives automated filtering by founding age, funding raised, stage, headcount, and region. Place time-bound promos under the separate dated `## Limited-Time & Seasonal Offers` section (sorted by soonest `YYYY-MM-DD` expiry first, followed by `Unknown (re-verify weekly)` entries), prune any expired `YYYY-MM-DD` entries on every weekly run, and re-verify `Unknown (re-verify weekly)` entries on their official pages (pruning any whose promo has ended).
 - Any program or seasonal offer found this way goes through the same triage and approval flow as catalog programs — never apply just because it exists.
 
 ## Phase 0 — Fact sheet (ONE message, never drip)

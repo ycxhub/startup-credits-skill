@@ -3821,7 +3821,7 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 
 ## Limited-Time & Seasonal Offers (15 active offers as of 2026-12-29)
 
-Active holiday, end-of-year, New Year, and limited-time promotional offers ($100+ value or 50%+ off) verified on each vendor's official page. Sorted by soonest expiry first. **Maintenance rule:** on every weekly scan, prune any offer whose `Expires` date has passed and add newly verified active offers.
+Active holiday, end-of-year, New Year, and limited-time promotional offers ($100+ value or 50%+ off) verified on each vendor's official page. Sorted by soonest expiry first, followed by `Unknown (re-verify weekly)` entries. **Maintenance rule:** on every weekly scan, prune any offer whose `YYYY-MM-DD` `Expires` date has passed, re-verify every `Unknown (re-verify weekly)` entry on its official page (pruning any whose promo has ended), and add newly verified active offers.
 
 ### HubSpot for Startups: Christmas AI GTM Stack
 - Offer: 90% off HubSpot + up to 10,000 free credits, plus partner holiday offers including 12 months free ElevenLabs Scale (33M chars), 1 month free Higgsfield AI Starter (200 credits), 1 month free or 50% off lemlist Multichannel (+10,000 lead credits), 50% off HeyReach Growth (6 months), 40% off Instantly (6 months), 20% off Lovable Business, plus Gamma, AWS, Google, and LinkedIn perks
@@ -3919,8 +3919,8 @@ Active holiday, end-of-year, New Year, and limited-time promotional offers ($100
 - Apply: https://www.tencentcloud.com/act/pro/chrismas-newyear-annual-sale-2026-2027
 - Eligibility: Tencent Cloud International accounts; One voucher per order; Orders must be placed from the campaign product cards
 - How to apply: Redeem a voucher code at the top of the Tencent Cloud Holiday Sale page (or claim directly), select eligible annual products, and confirm the deduction at checkout.
-- Expires: Seasonal (Christmas–New Year 2026–2027; verify on official page)
-- Notes: Discount-only holiday promotion covering Lighthouse, compute scaling, LLM Token Plans, and multimodal/3D AI services.
+- Expires: Unknown (re-verify weekly)
+- Notes: Discount-only Christmas–New Year 2026–2027 holiday promotion covering Lighthouse, compute scaling, LLM Token Plans, and multimodal/3D AI services; official page omits an explicit end date.
 - Verified: 2026-12-29
 
 ### ContentStudio: New Year 2027 Sale
@@ -3929,8 +3929,8 @@ Active holiday, end-of-year, New Year, and limited-time promotional offers ($100
 - Apply: https://contentstudio.io/new-year
 - Eligibility: Annual plan purchases (30-day money-back guarantee); Includes monthly AI text/image/video credits and MCP integration
 - How to apply: Select a yearly plan directly on contentstudio.io/new-year; discount is applied automatically.
-- Expires: Seasonal (New Year 2027; verify on official page)
-- Notes: Discount-only seasonal offer for multi-channel social scheduling, analytics, and AI content generation.
+- Expires: Unknown (re-verify weekly)
+- Notes: Discount-only New Year 2027 seasonal offer for multi-channel social scheduling, analytics, and AI content generation; official page omits an explicit end date.
 - Verified: 2026-12-29
 
 ### ThinkRank: Holiday Sale 2026
@@ -3939,8 +3939,8 @@ Active holiday, end-of-year, New Year, and limited-time promotional offers ($100
 - Apply: https://thinkrank.ai/holiday-sale-2026/
 - Eligibility: WordPress sites; Bring your own LLM API key for AI features; Applies to Starter, Innovator, Visionary yearly, and Visionary Lifetime
 - How to apply: Choose a plan directly on thinkrank.ai/holiday-sale-2026/; 50% holiday pricing is applied on the page.
-- Expires: Seasonal (Holiday 2026; verify on official page)
-- Notes: Discount-only offer for SEO rank tracking, schema, internal linking, and MCP server integration.
+- Expires: Unknown (re-verify weekly)
+- Notes: Discount-only Holiday 2026 offer for SEO rank tracking, schema, internal linking, and MCP server integration; official page omits an explicit end date.
 - Verified: 2026-12-29
 
 ### Apper: Christmas Sale
@@ -3949,8 +3949,8 @@ Active holiday, end-of-year, New Year, and limited-time promotional offers ($100
 - Apply: https://apper.io/black-friday
 - Eligibility: New subscriptions via the Christmas Sale page; Connects with your existing Claude or ChatGPT subscription
 - How to apply: Claim the 50% off discount directly from apper.io/black-friday.
-- Expires: Seasonal (Christmas/Holiday 2026; verify on official page)
-- Notes: Discount-only seasonal promo for building and deploying hosted portals/apps with auth, database, and Stripe billing.
+- Expires: Unknown (re-verify weekly)
+- Notes: Discount-only Christmas/Holiday 2026 promo for building and deploying hosted portals/apps with auth, database, and Stripe billing; official page omits an explicit end date.
 - Verified: 2026-12-29
 
 ### Synthesia: New Year Offer
@@ -3959,8 +3959,8 @@ Active holiday, end-of-year, New Year, and limited-time promotional offers ($100
 - Apply: https://www.synthesia.io/pricing
 - Eligibility: New customers and free-plan users upgrading to monthly Starter or Pro; Renews at standard price after month one
 - How to apply: Upgrade directly from synthesia.io/pricing while the New Year Offer countdown banner is live.
-- Expires: Limited-time New Year 2027 countdown (verify on official page)
-- Notes: Discount-only first-month promo (annual plans also discounted 38% / 3 months free).
+- Expires: Unknown (re-verify weekly)
+- Notes: Discount-only first-month New Year 2027 countdown promo (annual plans also discounted 38% / 3 months free); official page uses a live countdown without a fixed date.
 - Verified: 2026-12-29
 
 ### ElevenLabs: First-Month Promo (Starter & Creator)
@@ -3969,6 +3969,6 @@ Active holiday, end-of-year, New Year, and limited-time promotional offers ($100
 - Apply: https://elevenlabs.io/pricing
 - Eligibility: Monthly Starter or Creator signups; Renews at regular monthly price ($6/mo or $22/mo) after month one
 - How to apply: Sign up for monthly Starter or Creator directly at elevenlabs.io/pricing.
-- Expires: Limited-time promotional pricing (verify on official page)
-- Notes: Discount-only first-month promo on creative plans; venture-backed startups should also check ElevenLabs Grants (standing catalog) or HubSpot's Christmas AI GTM Stack for 12 months free Scale.
+- Expires: Unknown (re-verify weekly)
+- Notes: Discount-only first-month promotional pricing on creative plans (official page omits an end date); venture-backed startups should also check ElevenLabs Grants (standing catalog) or HubSpot's Christmas AI GTM Stack for 12 months free Scale.
 - Verified: 2026-12-29
