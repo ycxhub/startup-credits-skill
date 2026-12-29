@@ -7,13 +7,13 @@ description: Bulk-apply a startup to every startup credit/discount program it qu
 
 Apply a startup to every credit program it qualifies for, at scale, without ever inventing an answer — then triage replies, avoid unnecessary calls, and verify granted tiers. Battle-tested across 350+ programs and 28 submissions.
 
-The live merged program catalog is hosted at `https://ycxlabs.com/startup-credits.md` (361 programs as of 2026-12-15: 285 from `https://startupcredits.fyi/apply.md` — full credit to startupcredits.fyi for the foundational catalog and schema — plus 76 additional programs verified against each vendor's official page). If the human gives a URL or pastes their own list, fetch and parse it first.
+The live merged program catalog is hosted at `https://ycxlabs.com/startup-credits.md`, and this skill ships with an up-to-date bundled copy in `startup-credits.md` (377 standing programs + 15 active limited-time/seasonal offers as of 2026-12-29: 285 from `https://startupcredits.fyi/apply.md` — full credit to startupcredits.fyi for the foundational catalog and schema — plus 92 additional standing programs and a dated `Limited-Time & Seasonal Offers` section, all verified against each vendor's official page). If the human gives a URL or pastes their own list, fetch and parse it first.
 
-**Bundled reference copy.** This skill ships with `startup-credits.md` — a full snapshot of the 361-program merged catalog as of 2026-12-15 — so the data survives even if hosted URLs disappear. Use it as the baseline; treat amounts inside as of that date and re-verify each program's current terms on its official page before applying.
+**Bundled reference copy.** This skill ships with `startup-credits.md` so the data survives even if hosted URLs disappear. Use it as the baseline; treat amounts inside as of the latest verification date and re-verify each program's current terms on its official page before applying. Check the dated **`Limited-Time & Seasonal Offers`** section first for time-sensitive holiday, end-of-season, or New Year promos ($100+ value or 50%+ off) — always check each entry's `- Expires:` date before recommending or applying, and prune expired offers on weekly refresh runs.
 
-**Discovery beyond the list.** The snapshot is not exhaustive. Supplement it with deep web research targeting **$500+ programs** across all software categories (cloud, GPU/AI infra, databases, observability, auth, search, analytics, devtools, SaaS):
-- Use **Exa `/search` with `type: "deep"`** (or equivalent deep web search, respecting any user-specified spend cap) to uncover vendor startup pages beyond aggregators: query patterns like `"startup credits program"`, `"cloud credits for startups"`, `"AI startup credits"`, plus vendor-category terms relevant to the company's stack.
-- Check vendor/startup-community aggregators and cloud-provider startup pages directly; new programs launch constantly and amounts change. Always verify every newly discovered program against its official vendor page before adding or applying.
+**Discovery beyond the list.** The snapshot is not exhaustive. Supplement it with weekly deep web research targeting both **(1) standing startup credit programs ($500+ value)** and **(2) active limited-time / seasonal / holiday offers ($100+ value or 50%+ off)** across all startup software categories (AI tokens, GPUs, AI memory & content graphs, workplace productivity, dev tools, marketing, analytics, AI video, AI audio, AI music, and build/growth SaaS):
+- Use **Exa `/search` with `type: "deep"`** (or equivalent deep web search, respecting any user-specified spend cap) to uncover vendor startup pages and active seasonal promos beyond aggregators: query patterns like `"startup credits program"`, `"cloud credits for startups"`, `"AI startup credits"`, `"holiday sale 50% off"`, `"end of year"` / `"new year"` SaaS deals, plus vendor-category terms relevant to the company's stack.
+- Check vendor/startup-community aggregators and cloud-provider startup pages directly; new programs launch constantly and amounts change. Always verify every newly discovered standing program or seasonal offer against its official vendor page before adding or applying.
 - **Catalog schema (filter-ready).** Format every newly discovered entry to match the `startupcredits.fyi/apply.md` / `ycxlabs.com/startup-credits.md` schema so downstream tools can parse and filter programs reliably:
   ```markdown
   ### <Vendor>: <Program Name>
@@ -24,12 +24,12 @@ The live merged program catalog is hosted at `https://ycxlabs.com/startup-credit
   - Eligibility: <Semicolon-separated atomic criteria: founding age; funding cap; stage; headcount; geography; new-customer rule; partner requirement; card requirement>
   - How to apply: <Concrete steps>
   - Regions: <Geographic scope, if restricted>
+  - Expires: <YYYY-MM-DD, or Unknown (re-verify weekly) when the official page omits an end date — required for entries in the Limited-Time & Seasonal Offers section>
   - Notes: <Offer structure (upfront credits vs spend-matched/discount), expiry, caveats>
   - Verified: YYYY-MM-DD
   ```
-  Keep `- Eligibility:` strictly semicolon-separated and specific — it drives automated filtering by founding age, funding raised, stage, headcount, and region.
-- Candidate leads to verify if not yet in the catalog: **DigitalOcean Hatch**, **Hyperstack startup program**, **Cudo Compute**, **Latitude.sh**, **IBM for Startups**.
-- Any program found this way goes through the same triage and approval flow as catalog programs — never apply just because it exists.
+  Keep `- Eligibility:` strictly semicolon-separated and specific — it drives automated filtering by founding age, funding raised, stage, headcount, and region. Place time-bound promos under the separate dated `## Limited-Time & Seasonal Offers` section (sorted by soonest `YYYY-MM-DD` expiry first, followed by `Unknown (re-verify weekly)` entries), prune any expired `YYYY-MM-DD` entries on every weekly run, and re-verify `Unknown (re-verify weekly)` entries on their official pages (pruning any whose promo has ended).
+- Any program or seasonal offer found this way goes through the same triage and approval flow as catalog programs — never apply just because it exists.
 
 ## Phase 0 — Fact sheet (ONE message, never drip)
 
@@ -70,6 +70,7 @@ Confirm the working rules with the human (recommend these exact defaults):
 
 Biggest-value first, classify every program in one pass:
 
+- **EXPIRED** — for entries under `Limited-Time & Seasonal Offers`, check `- Expires:` against today's date: skip any offer whose `YYYY-MM-DD` date has passed, and re-verify `Unknown (re-verify weekly)` entries on their official page before queuing.
 - **CAP FAIL** — read eligibility first (founding year, total raised, employees, geography, stage). Log exact cap.
 - **PARTNER-GATED** — requires a specific bank/VC/accelerator relationship. Log it.
 - **OFFER-TYPE CHECK (upfront credits vs. spend-matched / discount-only)** — before investing application or follow-up time, verify whether the offer is **upfront free credits**, **spend-matched cashback / deposit-match** (requires spending or depositing real cash first), or **discount-only** (percentage off paid plans). Flag spend-matched and discount-only offers explicitly and skip/park them unless the human opted in.

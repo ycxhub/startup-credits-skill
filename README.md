@@ -11,7 +11,7 @@ Battle-tested in production: 350+ programs cataloged, ~280 triaged and 28 applic
 | File | What it is |
 |---|---|
 | [`SKILL.md`](SKILL.md) | The skill itself: fact-gathering questions, triage rules (including upfront credits vs. spend-matched/discount checks), fill/review/submit workflow, ledger template, post-application inbox triage & email-only follow-ups, Exa deep discovery schema, browser mechanics, eligibility-case writing |
-| [`startup-credits.md`](startup-credits.md) | Bundled snapshot of the merged 361-program catalog as of 2026-12-15 (285 from `startupcredits.fyi` + 76 additional verified programs), also hosted live at [ycxlabs.com/startup-credits.md](https://ycxlabs.com/startup-credits.md) |
+| [`startup-credits.md`](startup-credits.md) | Bundled snapshot of the merged catalog as of 2026-12-29: 377 standing programs (285 from `startupcredits.fyi` + 92 additional verified programs) plus a separate dated `Limited-Time & Seasonal Offers` section (15 active offers with expiry dates), also hosted at [ycxlabs.com/startup-credits.md](https://ycxlabs.com/startup-credits.md) |
 
 ## What the skill does
 
@@ -21,7 +21,7 @@ Battle-tested in production: 350+ programs cataloged, ~280 triaged and 28 applic
 4. **Keeps a ledger** — every program with status, offer type, verbatim confirmation texts, exact skip reasons, and a running dollar summary ($ applied · $ pending · $ on hold · $ ineligible).
 5. **Triages post-application replies into a claimable to-do list** — buckets Gmail responses (ready to claim with redemption deadlines, already active, needs call/reply, declined), drafts no-call email-only follow-ups, and verifies granted tiers against published startup offers (drafting pushback when only a base signup tier is granted).
 6. **Writes the eligibility case** when the human delegates wording — strictly from facts they provided or the company publishes.
-7. **Discovers new $500+ programs** using Exa `/search` (`type: "deep"`) and formats them in the filter-ready semicolon-separated `Eligibility` schema.
+7. **Discovers new $500+ standing programs and active seasonal offers ($100+ or 50%+ off)** using Exa `/search` (`type: "deep"`), formats them in the filter-ready semicolon-separated `Eligibility` schema, and tracks expiry dates in a separate dated section (pruning expired promos on weekly runs).
 
 ## How to use it
 
@@ -42,7 +42,7 @@ Battle-tested in production: 350+ programs cataloged, ~280 triaged and 28 applic
 ## Credits and sources
 
 - **Foundational catalog & schema:** [startupcredits.fyi](https://startupcredits.fyi) — the 285-program foundational catalog, agent playbook (`apply.md`), and filter-ready `Eligibility` schema, included here with full credit. Check their live list for updates.
-- **Merged catalog (361 programs):** [ycxlabs.com/startup-credits.md](https://ycxlabs.com/startup-credits.md) — merges `startupcredits.fyi` with 76 additional verified programs (72 via Exa deep search on 2026-12-11 and 4 from the Brex 25 on 2026-12-15).
+- **Merged catalog (377 standing programs + dated seasonal offers):** [ycxlabs.com/startup-credits.md](https://ycxlabs.com/startup-credits.md) — merges `startupcredits.fyi` with 92 additional verified standing programs (72 via Exa deep search on 2026-12-11, 4 from the Brex 25 on 2026-12-15, and 16 via weekly Exa deep search on 2026-12-29) plus a separate dated `Limited-Time & Seasonal Offers` section (15 active offers verified 2026-12-29).
 - **Methodology:** developed and battle-tested by [Devin](https://devin.ai) (Cognition AI) sessions applying for [Murf AI](https://murf.ai) in December 2026, at the direction of Chaitanya Y.
 - All program names, offers, and trademarks belong to their respective companies.
 
