@@ -13,7 +13,7 @@ Hosted at: https://ycxlabs.com/startup-credits.md
    - Team size, stage, total funding raised, and the names of any investors, accelerators or incubators
    - Monthly spend or expected usage on cloud and AI, if any
    - Which tools they already use (so you skip programs that only apply to new customers)
-2. **Shortlist.** Using the founder's answers, pick the programs they plausibly qualify for. Order by value, largest first. Skip programs that require an investor or accelerator they don't have; programs under "Apply directly" don't need one. Show the shortlist with amounts and a one-line reason for each, then continue without waiting unless the founder objects.
+2. **Shortlist.** Using the founder's answers, pick the programs they plausibly qualify for. Order by value, largest first. Skip programs that require an investor or accelerator they don't have; programs under "Apply directly" don't need one. For entries under "Limited-Time & Seasonal Offers", check `- Expires:` against today's date: skip any offer whose `YYYY-MM-DD` expiry has passed, and re-verify `Unknown (re-verify weekly)` entries on their official page before shortlisting. Show the shortlist with amounts and a one-line reason for each, then continue without waiting unless the founder objects.
 3. **Fill applications.** Open each program's Apply link in the founder's browser and fill in the form with the founder's real answers. Work quickly and keep going between programs.
    - Stop and ask the founder only for logins, captchas, two-factor codes, payment details, or a question you can't answer from what they told you.
    - Never invent facts, numbers, investors, or customers. Never tick a box claiming eligibility the founder doesn't meet.

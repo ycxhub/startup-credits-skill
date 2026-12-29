@@ -70,6 +70,7 @@ Confirm the working rules with the human (recommend these exact defaults):
 
 Biggest-value first, classify every program in one pass:
 
+- **EXPIRED** — for entries under `Limited-Time & Seasonal Offers`, check `- Expires:` against today's date: skip any offer whose `YYYY-MM-DD` date has passed, and re-verify `Unknown (re-verify weekly)` entries on their official page before queuing.
 - **CAP FAIL** — read eligibility first (founding year, total raised, employees, geography, stage). Log exact cap.
 - **PARTNER-GATED** — requires a specific bank/VC/accelerator relationship. Log it.
 - **OFFER-TYPE CHECK (upfront credits vs. spend-matched / discount-only)** — before investing application or follow-up time, verify whether the offer is **upfront free credits**, **spend-matched cashback / deposit-match** (requires spending or depositing real cash first), or **discount-only** (percentage off paid plans). Flag spend-matched and discount-only offers explicitly and skip/park them unless the human opted in.
