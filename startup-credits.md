@@ -3867,10 +3867,10 @@ Active holiday, end-of-year, New Year, and limited-time promotional offers ($100
 - Offer: $1,000 in Devin Bot credits at work, plus a free month of personal Devin Max and another $1,000 in Bot credits at home ($2,000+ total value)
 - Category: Dev Tools
 - Apply: https://devin.ai/startups
-- Eligibility: Early-stage VC-backed startups or bootstrapped startups with significant market traction; Application review required
-- How to apply: Apply via devin.ai/startups before January 3, 2027.
+- Eligibility: Early-stage VC-backed startups or bootstrapped startups with significant market traction; Application review required; Shares the single application form with Cognition: Devin for Startups (do not submit twice)
+- How to apply: Submit once via devin.ai/startups before January 3, 2027. If you already shortlisted or submitted Cognition: Devin for Startups, skip queuing a second application — the same form covers both.
 - Expires: 2027-01-03
-- Notes: Limited-time holiday bonus alongside the standing Devin for Startups program ($15K free credits + up to $50K 1:1 matching grants).
+- Notes: Limited-time holiday bonus delivered through the same devin.ai/startups form as the standing Cognition: Devin for Startups program ($15K free credits + up to $50K 1:1 matching grants); do not file a duplicate application.
 - Verified: 2026-12-29
 
 ### Vercel: Holiday Bundle (Pro + Token Pass)
