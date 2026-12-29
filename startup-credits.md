@@ -1,6 +1,6 @@
 # Startup Credits: instructions for AI agents
 
-You are helping a startup founder apply for startup credit programs. This file lists 361 programs, verified against each official page (latest check 2026-12-15): 285 programs from [startupcredits.fyi](https://startupcredits.fyi/apply.md) (full credit to startupcredits.fyi for the foundational catalog and schema; original machine-readable version at https://startupcredits.fyi/deals.json) plus 76 additional programs verified against each vendor's official program page (72 via Exa deep search on 2026-12-11 and 4 from the Brex 25 on 2026-12-15).
+You are helping a startup founder apply for startup credit programs. This file lists 377 standing programs plus 15 active limited-time/seasonal offers, verified against each official page (latest check 2026-12-29): 285 programs from [startupcredits.fyi](https://startupcredits.fyi/apply.md) (full credit to startupcredits.fyi for the foundational catalog and schema; original machine-readable version at https://startupcredits.fyi/deals.json) plus 92 additional standing programs (72 via Exa deep search on 2026-12-11, 4 from the Brex 25 on 2026-12-15, and 16 via weekly Exa deep search on 2026-12-29) and a separate dated Limited-Time & Seasonal Offers section (15 active offers verified 2026-12-29).
 
 Hosted at: https://ycxlabs.com/startup-credits.md
 
@@ -21,7 +21,7 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 4. **Confirm, then submit.** Before submitting anything, show one summary of every application you filled (program, key answers, anything left blank). Submit all of them when the founder says go.
 5. **Report.** At the end, list what was submitted, what's pending (and why), and any follow-ups such as "check your inbox for a verification email from AWS".
 
-## Apply directly (246 programs, no investor needed)
+## Apply directly (259 programs, no investor needed)
 
 ### ComputeSphere: ComputeSphere for Startups
 - Offer: Up to $150,000 in ComputeSphere cloud hosting credits for 12 months (up to $150,000)
@@ -43,6 +43,17 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Regions: Countries where Azure is available
 - Notes: Restructured into usage-based milestones: higher credits unlock automatically with sustained Azure usage rather than upfront grants. Without business verification within 90 days (or once $200 is used) the sponsorship is cancelled; Milestone 3 must be reached within 180 days of business verification. Credits only cover Microsoft Foundry models sold directly by Azure (such as Azure OpenAI); models billed by third parties, including Anthropic, are excluded and billed separately.
 - Verified: 2026-12-04
+
+### Zoom AI Services: AI Launchpad Startup Grants
+- Offer: Up to $150,000 in Zoom AI Services platform credits across Seed ($5,000), Growth ($50,000), and Scale ($150,000) tiers (up to $150,000)
+- Category: AI
+- Apply: https://zoom.ai/ai-launchpad
+- Without an investor: Direct application open to pre-seed through growth-stage AI startups; funding stage is not a strict requirement
+- Eligibility: Early- to growth-stage startup; Small to mid-sized product and engineering team; Building an AI-first product or service; Working prototype, production product, or clear technical roadmap; Use case leveraging speech, voice agents, translation, summarization, or decision intelligence APIs; Global (subject to applicable laws)
+- How to apply: Submit the online application form on the Zoom AI Launchpad page (under 10 minutes); shortlisted founders complete a 20-minute interview call.
+- Regions: Global (subject to applicable laws)
+- Notes: Upfront platform credits covering Zoom AI Services (STT, Translation, Summarization, Decisions, and Voice Agent APIs), plus priority/early API access and technical support by tier. Separate from Zoom Workplace's Zoom for Startups seat discount. Limited spots available.
+- Verified: 2026-12-29
 
 ### Mixpanel: Mixpanel for Startups
 - Offer: First year free on the Startup Plan (worth $145,000): 1 billion events, 1 million Session Replays, full product suite (up to $145,000)
@@ -156,6 +167,16 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Notes: Credit amount depends on stage and intended usage. Existing Kong customers meeting the criteria can also apply. Credits cover AI Gateway, API Gateway, Mesh, Event Gateway, and Metering and Billing.
 - Verified: 2026-12-04
 
+### Logits: Logits Startup Program
+- Offer: $5,000 to $100,000 in inference credits (Build up to $5K: $1K free + $4K 1:1 matched; Launch up to $25K: $15K free + $10K matched; Scale up to $50K: $25K free + $25K matched; Partner invite-only up to $100K: $50K free + $50K matched) plus custom-model engineering hours (up to $100,000)
+- Category: AI
+- Apply: https://logits.com/startups
+- Without an investor: Build tier ($1,000 free + up to $4,000 matched) is open to bootstrapped startups or teams that raised under $500K with a live product and users; Launch and Scale also accept qualifying paid inference spend ($10K+/mo or $25K+/mo) without VC backing
+- Eligibility: New Logits accounts only; One grant per company (tier upgrades and Partner excepted); Build: bootstrapped or raised under $500K with live product and users; Launch: raised $500K–$5M, paying $10K+/mo for inference, or in a partner accelerator; Scale: raised over $5M or paying $25K+/mo for inference; Valid payment card required to redeem; Agree to customer name and logo use
+- How to apply: Submit the form on logits.com/startups; if approved as a fit, complete a 15-minute (Build) or 30-minute (Launch/Scale) intro call and provide proof of funding or latest monthly inference invoice.
+- Notes: Each credit tranche expires 6 months after reaching your account. Free credits arrive on approval; matched credits are added 1:1 as you pay for inference (effectively 50% off after free credits). Launch/Scale/Partner include 3/5/15 forward-deployed engineering hours for custom models. Quarterly cohort caps apply.
+- Verified: 2026-12-29
+
 ### PyAI: PyAI for Startups
 - Offer: Up to $100,000 in voice AI product credits for 12 months (up to $100,000)
 - Category: AI
@@ -231,6 +252,16 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - How to apply: Upgrade to a monthly Team or Business plan, then submit the startup application; the discount is applied to your first invoice after acceptance.
 - Notes: Cannot be combined with other sales discounts. Not transferable between cloud accounts or to self-hosted deployments. Customers already on paid plans for multiple billing cycles are ineligible.
 - Verified: 2026-12-04
+
+### Appice: Appice Liftoff
+- Offer: Up to $50,000 in Appice real-time customer decisioning platform credits for 12 months: Pre-seed $10,000, Seed $25,000, Series A up to $50,000 (up to $50,000)
+- Category: Sales & Marketing
+- Apply: https://appice.ai/startup.html
+- Without an investor: Direct application; credits are sized by startup stage (Pre-seed $10K, Seed $25K, Series A up to $50K) with no partner code required
+- Eligibility: Early-stage startup (Pre-seed through Series A); Building a product with real-time customer engagement or growth decisioning needs; Sign lightweight program agreement
+- How to apply: Complete the 5-minute application form on appice.ai/startup.html; eligibility decisions arrive within 48 hours and credits land in your tenant on day one.
+- Notes: Upfront credits valid for 12 months with $0 setup fees, three live onboarding workshops with a solutions architect, startup decision templates (trial-to-paid, onboarding, churn save, reactivation), and a shared Slack channel with engineering. If launch takes longer than 6 weeks, Appice extends credits rather than the deadline.
+- Verified: 2026-12-29
 
 ### Autobound: Autobound for Startups
 - Offer: $1,000 to $50,000 in Signal API, MCP server, and data export credits (up to $50,000)
@@ -427,6 +458,107 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - How to apply: Fill out the application form at oxyy.ai/startups/apply describing what you are building.
 - Notes: Credits are valid for 12 months and drawn down automatically before your own balance is touched.
 - Verified: 2026-12-11
+
+### Hindsight (Vectorize): Hindsight Cloud for Startups
+- Offer: Up to $15,000 in Hindsight Cloud AI agent memory credits ($1,000 free to start, +$4,000 Launch bonus, +$10,000 Scale bonus) (up to $15,000)
+- Category: AI
+- Apply: https://hindsight.ai/startups
+- Without an investor: Profitable product startups with real customer traction qualify alongside angel-backed, pre-seed, seed, and early Series A startups
+- Eligibility: Angel-backed, pre-seed, seed, early Series A, or profitable business with real customer traction; Shipping an external SaaS, mobile app, API, or platform where end customers interact with agents; Memory is a core product feature whose usage scales with adoption; Not an AI dev studio, agency, consultancy, internal-only agent deployment, or academic/hackathon project
+- How to apply: Submit the 2-minute application form on hindsight.ai/startups describing your product, stage, and agent memory use case; decisions arrive within 48 hours.
+- Notes: Staged upfront credits ($1,000 Build → $4,000 Launch → $10,000 Scale) plus a dedicated Slack channel with Hindsight's engineering team, monthly office hours, and a memory architecture review.
+- Verified: 2026-12-29
+
+### Sail Research: Sail for Startups
+- Offer: Up to $10,000 in free credits shared across open-model inference (with LoRA support) and Sailboxes persistent sandboxes (up to $10,000)
+- Category: AI
+- Apply: https://www.sailresearch.com/startups
+- Without an investor: Bootstrapped and funded startups are both welcome to apply directly
+- Eligibility: Bootstrapped or funded startup building with Sail; Active Sail account email; Individual application review based on company and workload
+- How to apply: Create a Sail account, then submit the application on sailresearch.com/startups using your Sail account email describing your company and workload.
+- Notes: One shared credit balance covers both open-model inference and Sailboxes elastic sandboxes. Also includes a dedicated shared Slack channel, onboarding support, swag, and optional office coworking by approval. Applying does not guarantee the $10,000 maximum.
+- Verified: 2026-12-29
+
+### Wafer: Wafer for Startups
+- Offer: $1,000 to $10,000 in free Wafer credits to evaluate and run open models against your current LLM stack (up to $10,000)
+- Category: AI
+- Apply: https://www.wafer.ai/startups
+- Without an investor: Direct application; venture-backed startups with growing AI usage and ready-to-run evals are prioritized
+- Eligibility: AI is core to the product; Usage growing quickly; Team has evals ready to run; Venture-backed startups prioritized; Work email and company website required
+- How to apply: Submit your work email and company website on wafer.ai/startups (or contact hi@wafer.ai); the team reviews each application and follows up by email.
+- Notes: Upfront free credits with zero data retention and a tailored prompt for running evals from your coding agent to benchmark open models on quality, latency, and cost.
+- Verified: 2026-12-29
+
+### Corti: Corti for Startups
+- Offer: Up to $5,000 in free API credits across Corti Models and speech-to-text, coding, and agent APIs (up to $5,000)
+- Category: AI
+- Apply: https://corti.ai/startups
+- Without an investor: Open to founders across any industry by direct application; no equity or investor referral required
+- Eligibility: Startup building with Corti Models or speech/coding/agent APIs; Any industry (regulated and healthcare workflows supported); Rolling application review
+- How to apply: Submit the application form on corti.ai/startups describing your company, use case, and platform plans; responses arrive within two weeks and credits land the day you are accepted.
+- Notes: Upfront free API credits with no equity, EU/US sovereign cloud hosting options, roadmap scoping with Corti's AI team, founder-led webinars, and event invitations (New York, Copenhagen, London, Berlin).
+- Verified: 2026-12-29
+
+### Keenable: Keenable AI Startups Program
+- Offer: $5,000 in Keenable credits valid for 6 months across all Keenable products (up to $5,000)
+- Category: AI
+- Apply: https://keenable.ai/startups
+- Without an investor: Open to ambitious AI teams with less than $50M in funding (as well as Accel/Conviction-backed startups and Keenable partners)
+- Eligibility: AI team with less than $50M in funding, or backed by Accel or Conviction, or a friend/partner of Keenable
+- How to apply: Apply directly on keenable.ai/startups.
+- Notes: $5,000 credit balance (roughly 1.25M search requests or 50,000 Keenable SELECT queries) valid for 6 months with continuous daily spend, plus a shared Slack channel, an onboarding call with an engineer, and GTM launch support.
+- Verified: 2026-12-29
+
+### pyannoteAI: Voice AI Startup Program
+- Offer: Up to $3,000 in pyannoteAI API credits over 12 months plus solution-engineer onboarding (up to $3,000)
+- Category: AI
+- Apply: https://www.pyannote.ai/startup-program
+- Without an investor: Direct application; no investor or accelerator referral required
+- Eligibility: Pre-seed, seed, or up to Series B stage; Fewer than 25 employees; Product in production or launching within 6 months; Voice AI is the core of the product (not a side feature); Not an agency or consultancy; Not an existing pyannoteAI customer (including enterprise contracts); Not a short-term or one-off project; One application per company
+- How to apply: Submit the 5-minute application form on pyannote.ai/startup-program (no pitch deck needed), then complete a 20-minute scoping call with the team.
+- Notes: Upfront API credits valid for 12 months covering Precision-3 speaker diarization, speaker identification, speaker separation, speech overlap detection, and STT orchestration, plus customized pipeline onboarding and early model access.
+- Verified: 2026-12-29
+
+### Morph: Morph Startup Credits Program
+- Offer: Up to $1,000 in Morph API credits for fast code editing and search models (up to $1,000)
+- Category: Dev Tools
+- Apply: https://www.morphllm.com/startups
+- Without an investor: Open to early-stage startups and accelerator teams by direct application
+- Eligibility: Early-stage startup or accelerator participant building with Morph; Must create a Morph account and named organization before applying; Organizations with a billing method on file are approved first
+- How to apply: Create a Morph account, name your organization, add a billing method, and submit the startup credits application at morphllm.com/startups.
+- Notes: Includes priority technical support and a direct Slack channel with the Morph team. Credit expiry is not published on the page.
+- Verified: 2026-12-29
+
+### Keiki: Keiki for Startups
+- Offer: $500 in Keiki platform credit plus a free iMessage line for the first month (up to $500)
+- Category: AI
+- Apply: https://onkeiki.com/startups
+- Without an investor: Full offer by direct application; no investor required
+- Eligibility: Founded within the last 10 years; Live website for a software product
+- How to apply: Submit the application form on onkeiki.com/startups; applications go directly to the team with replies within a few days.
+- Notes: Upfront platform credit usable toward AI replies, email, and customer-facing agent tools, plus a provisioned iMessage number for month one.
+- Verified: 2026-12-29
+
+### DigitalOcean: DigitalOcean Startups
+- Offer: 12 months of DigitalOcean cloud infrastructure credits (amount varies by startup; selected startups invited to apply for GPU credit packages), 15 months of free Standard-tier support, plus partner perks
+- Category: Cloud & Hosting
+- Apply: https://www.digitalocean.com/startups
+- Without an investor: Direct application available via digitalocean.com/startups (replaces the retired DigitalOcean Hatch program)
+- Eligibility: Registered startup company; Valid DigitalOcean account required before applying; No reselling/sublicensing or cryptocurrency mining; Subject to DigitalOcean review and approval
+- How to apply: Create a DigitalOcean account, accept the DigitalOcean Startups Terms of Service, and submit the application at digitalocean.com/startups.
+- Notes: Replaces DigitalOcean Hatch (retired per May 2026 terms). Credit amounts vary and expire 12 months from acceptance; unused credits are forfeited at expiry. Also includes 1:1 sessions with DigitalOcean product/engineering teams and third-party partner perks (e.g., Stripe Atlas discount, SaaS credits).
+- Verified: 2026-12-29
+
+### Kiro (AWS): Kiro for Startups
+- Offer: Up to 1 year of free Kiro Pro+ AI IDE credits across three tiers: Starter (up to 2 users), Growth (up to 10 users), and Scale (up to 30 users)
+- Category: Dev Tools
+- Apply: https://kiro.dev/startups/
+- Without an investor: Direct application open to early-stage through Series A startups globally; no investor referral required
+- Eligibility: Early-stage to Series A startup; Official business email matching company domain; AWS Account ID using a matching email address; Not holding active AWS Activate Credits (Activate credits can be used for Kiro instead); Must log in to Kiro via AWS IAM Identity Center (Kiro Enterprise), not Builder ID or social login; Geographic exclusions apply
+- How to apply: Sign in with your AWS account and submit the Kiro for Startups form at kiro.dev/startups/; applications are reviewed on a rolling basis and approved credits are added automatically to your AWS account.
+- Regions: Most countries where AWS billing is available; excludes Argentina, Belarus, Brazil, China/GCR, Cuba, France, Germany, Iran, Italy, Mexico, North Korea, Poland, Russia, Spain, Syria, Crimea/DNR/LNR, and UAE
+- Notes: Limited-time rolling startup program; no fixed USD ceiling published on the program page (value scales by seat tier up to 30 Kiro Pro+ users for 12 months). Exceeding tier seats or upgrading above Pro+ incurs standard charges.
+- Verified: 2026-12-29
 
 ### Rox: Rox for Startups
 - Offer: $25,000 in free Rox AI revenue agent credits with an enterprise contract plus a free Forward-Deployed Engineering workshop ($25,000)
@@ -2536,7 +2668,7 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Notes: FAQ says 'venture-backed, bootstrapped, or anywhere in between' but the application terms require outside funding. No credit card upfront; must choose a paid plan when the trial ends.
 - Verified: 2026-12-04
 
-## Needs an investor, accelerator or partner referral (100 programs)
+## Needs an investor, accelerator or partner referral (103 programs)
 
 ### PayPal: PayPal for Startups Fee Waiver
 - Offer: Up to $500,000 in waived PayPal Checkout and domestic card processing fees for the first 12 months (up to $500,000)
@@ -2598,6 +2730,15 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - How to apply: Apply at databricks.com/product/startups or neon.com/startups, or ask a partner VC to nominate you; Neon says replies come within a few business days.
 - Notes: Since June 16, 2026 Neon's startup program is consolidated into the Databricks Startup Program (one application covers both). Listed once here to avoid double-counting. The venture-backed track needs institutional funding or an accelerator, not a referral code. Separate invite-only Databricks AI Accelerator Program also exists.
 - Verified: 2026-12-04
+
+### Hanzo AI: Hanzo Startup Program
+- Offer: Up to $150,000 in Hanzo Cloud credits redeemable across AI API, GPUs, storage, and deploys (up to $150,000)
+- Category: AI
+- Apply: https://docs.hanzo.ai/docs/startups
+- Eligibility: Institutional funding from a recognized (tier-1) venture firm or accelerator; Active build or concrete plan to build on Hanzo Cloud; Account in good standing at platform.hanzo.ai
+- How to apply: Create an account at platform.hanzo.ai (includes $5 free trial credits, no card required), then submit your startup at hanzo.ai/startups with company, funding, and build details.
+- Notes: Award scales with stage and traction; credits apply to all metered usage on api.hanzo.ai and support bring-your-own-compute orchestration plus priority architecture support. Techstars-backed startups qualify for custom perks on top of the standard award.
+- Verified: 2026-12-29
 
 ### Aiven: Aiven for Startups
 - Offer: From $12,000 up to $100,000 in Aiven credits over 12 months (up to $100,000)
@@ -2696,6 +2837,15 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Notes: The $50,000 headline requires being in the current YC batch. The standard offer is open to any qualifying startup. Includes concierge onboarding. The application form is hosted on Jotform (form.jotform.com/243116844210144) and linked from the official page.
 - Verified: 2026-12-04
 
+### Zep: Zep for Emerging Companies
+- Offer: More than $40,000 in total enterprise context/memory discounts over a 3-year term ($13,000 for year one, implementation fee waived) (up to $40,000)
+- Category: AI
+- Apply: https://www.getzep.com/emerging/
+- Eligibility: Raised between $1M and $10M in funding; Building an agent, copilot, or AI-native app moving to production (context infrastructure is not your core product); Uses Zep's standard terms and fixed 3-year order form with zero redlines
+- How to apply: Apply via getzep.com/emerging/ to lock in the fixed 3-year Emerging Companies order form.
+- Notes: Discounted enterprise plan rather than free credits ($13,000 in year one; year-two and year-three step-down prices are locked in writing up front). Includes everything in Flex Plus for up to 50 users plus SOC 2 Type II, HIPAA BAA/DPA, BYOK via AWS KMS, guaranteed rate limits, 1-year audit logs, EU data residency on request, pooled annual usage (>2x Flex Plus), and FDE-led onboarding.
+- Verified: 2026-12-29
+
 ### Vercel: Vercel for Startups
 - Offer: Up to $30,000 in Flexible Commitment Amount plus Enterprise-tier access for one year (up to $30,000)
 - Category: Cloud & Hosting
@@ -2723,6 +2873,15 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - How to apply: YC founders claim via the Resend YC deal page / Bookface.
 - Notes: YC-only. Resend has no open startup program (resend.com/startups returns 404); non-YC startups get the standard free plan (3,000 transactional emails/month). Page doesn't state a duration for the alumni credits.
 - Verified: 2026-12-04
+
+### FlexAI: FlexAI for Startups
+- Offer: $1,000 in Token Factory serverless inference credit, then 50% off first 3 months and 30% off next 3 months, plus 50% off Dedicated GPUs and managed fine-tuning for 6 months (up to $1,000)
+- Category: AI
+- Apply: https://flex.ai/startups
+- Eligibility: Raised $1M+ from venture investors or backed by an accelerator; AI-native product where inference is central; At least one machine learning engineer on staff; Continuous inference or agent workload in production (not project-based); Verified business account with credit card on file and cleared balance top-up required before approval
+- How to apply: Sign up at flex.ai, verify your business, add a card and top up your balance, then apply from dashboard Settings -> Startup Program with lead investor/accelerator proof and projected monthly spend; reviewed within 10 business days.
+- Notes: Combines $1,000 upfront serverless inference credit with multi-month percentage discounts on Token Factory and Dedicated GPUs/managed fine-tuning. Approval requires a cleared top-up first.
+- Verified: 2026-12-29
 
 ### RevOps.ai: RevOps.ai for Startups
 - Offer: $25,000 in RevOps.ai AI revenue agent credits valid for 6 months ($25,000)
@@ -3659,3 +3818,157 @@ Hosted at: https://ycxlabs.com/startup-credits.md
 - Regions: SVB clients (US and international)
 - Notes: offers.svb.com now redirects to offers.firstcitizens.com and is JS-rendered; offers verified via indexed official pages. No total value stated.
 - Verified: 2026-12-04
+
+## Limited-Time & Seasonal Offers (15 active offers as of 2026-12-29)
+
+Active holiday, end-of-year, New Year, and limited-time promotional offers ($100+ value or 50%+ off) verified on each vendor's official page. Sorted by soonest expiry first. **Maintenance rule:** on every weekly scan, prune any offer whose `Expires` date has passed and add newly verified active offers.
+
+### HubSpot for Startups: Christmas AI GTM Stack
+- Offer: 90% off HubSpot + up to 10,000 free credits, plus partner holiday offers including 12 months free ElevenLabs Scale (33M chars), 1 month free Higgsfield AI Starter (200 credits), 1 month free or 50% off lemlist Multichannel (+10,000 lead credits), 50% off HeyReach Growth (6 months), 40% off Instantly (6 months), 20% off Lovable Business, plus Gamma, AWS, Google, and LinkedIn perks
+- Category: Perk Bundles
+- Apply: https://offers.hubspot.com/gtm-tech-stack-2026
+- Eligibility: Venture-backed startups; Partner offers subject to individual vendor terms (typically new customers)
+- How to apply: Claim the bundle directly on offers.hubspot.com/gtm-tech-stack-2026 before the December 31, 2026 deadline.
+- Expires: 2026-12-31
+- Notes: Limited-time holiday GTM bundle combining HubSpot startup pricing with high-value AI voice, video, app-building, and outbound partner deals.
+- Verified: 2026-12-29
+
+### HighLevel: End of Year Promo Week 2026
+- Offer: 50% off every HighLevel plan for the first 3 months (e.g., Founder Plan $248.50/mo vs $497/mo, saving up to $745.50)
+- Category: Sales & Marketing
+- Apply: https://www.gohighlevel.com/hello-2027-v2
+- Eligibility: New HighLevel subscriptions; Valid payment method required; Free bundled AI tools subject to fair-use limits (AI agents and sub-account usage billed separately)
+- How to apply: Sign up via the HighLevel End of Year Promo Week page before December 31, 2026; 50% discount applies automatically to the first 3 months.
+- Expires: 2026-12-31
+- Notes: Discount-only offer on all-in-one CRM, funnel, email, and AI marketing workflows; renews at standard monthly rate after month 3.
+- Verified: 2026-12-29
+
+### Jotform: End of Year Sale 2026
+- Offer: 60% off Jotform annual plans (Bronze, Silver, Gold)
+- Category: Productivity
+- Apply: https://www.jotform.com/discounts/end-of-year/
+- Eligibility: Annual plan subscriptions only; Excludes Jotform Enterprise; Recurring subscription (30-day money-back guarantee)
+- How to apply: Select an annual plan on jotform.com/discounts/end-of-year/ before the year-end cutoff.
+- Expires: 2026-12-31
+- Notes: Discount-only offer for forms, workflows, and data collection; renews at standard annual pricing after the first year.
+- Verified: 2026-12-29
+
+### Blip AI: Holiday Sale
+- Offer: 50% off Blip AI Pro billed monthly ($7.50/mo vs $15/mo) or yearly ($72/yr vs $144/yr) with code `HOLIDAY50`
+- Category: AI
+- Apply: https://www.blipai.app/black-friday
+- Eligibility: New Pro subscriptions; Promo code `HOLIDAY50` required at checkout
+- How to apply: Apply code `HOLIDAY50` at checkout on blipai.app/black-friday (7-day free trial available).
+- Expires: 2026-12-31
+- Notes: Discount-only holiday promo for AI voice dictation and call-recording productivity workflows.
+- Verified: 2026-12-29
+
+### Devin: Holiday Bots for Startups
+- Offer: $1,000 in Devin Bot credits at work, plus a free month of personal Devin Max and another $1,000 in Bot credits at home ($2,000+ total value)
+- Category: Dev Tools
+- Apply: https://devin.ai/startups
+- Eligibility: Early-stage VC-backed startups or bootstrapped startups with significant market traction; Application review required
+- How to apply: Apply via devin.ai/startups before January 3, 2027.
+- Expires: 2027-01-03
+- Notes: Limited-time holiday bonus alongside the standing Devin for Startups program ($15K free credits + up to $50K 1:1 matching grants).
+- Verified: 2026-12-29
+
+### Vercel: Holiday Bundle (Pro + Token Pass)
+- Offer: First month of Vercel Pro + Token Pass for $10: includes up to $100 in AI Gateway Token Pass credits, $20 in Pro infrastructure credit, and 1 eligible domain free for the first year ($120+ value for $10)
+- Category: Cloud & Hosting
+- Apply: https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass
+- Eligibility: Teams new to both Vercel Pro and Token Pass; Valid payment method required; Auto-renews at $25/month unless canceled
+- How to apply: Check team eligibility and activate the Holiday Bundle from the Vercel changelog link between Dec 18, 2026 (1:30pm PST) and Jan 3, 2027 (11:59pm PST).
+- Expires: 2027-01-03
+- Notes: Token credits apply only to eligible Token Pass models on Vercel AI Gateway; additional usage, seats, and add-ons bill separately.
+- Verified: 2026-12-29
+
+### Sumi Studio: Christmas & New Year Sale
+- Offer: Up to 50% off annual AI video generation plans (Ultra $2,394/yr vs $4,788/yr, saving $2,394; Pro 40% off at $424.80/yr; Starter 20% off at $182.40/yr) plus 2,000–40,000 bonus video credits and up to 10,000 HappyWan credits
+- Category: AI
+- Apply: https://sumistudio.ai/en/holiday
+- Eligibility: First-year annual plan purchases; Renews at standard annual pricing after year one; Subscription credits do not roll over
+- How to apply: Choose an annual plan on sumistudio.ai/en/holiday before January 4, 2027 at 11:59 PM PT (January 5 at 8:00 AM UTC).
+- Expires: 2027-01-04
+- Notes: Discount-only offer with bonus generation credits (bonus video credits valid 30 days; HappyWan credits valid 7 days).
+- Verified: 2026-12-29
+
+### WPOS: Extended Holiday Sale
+- Offer: 50% off WPOS AI WordPress agent licenses for 2 months with code `HOLIDAY50`, plus 15,000 bonus credits with any plan and +25% extra credits on credit packs
+- Category: Dev Tools
+- Apply: https://wpos.ai/black-friday/
+- Eligibility: New WPOS plan subscriptions; Promo code `HOLIDAY50` required for the 50% discount
+- How to apply: Start a plan on wpos.ai/black-friday/ and apply code `HOLIDAY50` before Monday, January 4, 2027.
+- Expires: 2027-01-04
+- Notes: Discount plus bonus credit pack for WordPress site-building AI agent (works natively with Elementor, Gutenberg, Divi, and MCP/Claude Code/Cursor/Codex).
+- Verified: 2026-12-29
+
+### Degird: New Year 2027 Sale
+- Offer: 60% off all 9 Degird SaaS and AI products (including Flowvdo AI video, Cliedesk AI support, Zoowing marketing, Revoye AI features, Tubeup/Vdoup video publishing) with code `NEWYEAR60`
+- Category: Sales & Marketing
+- Apply: https://degird.com/blog/degird-new-year-deals-2027
+- Eligibility: Applies to all 9 paid Degird products (subscriptions and lifetime deals); Promo code `NEWYEAR60` required at checkout
+- How to apply: Select any product from the Degird New Year deals page and apply code `NEWYEAR60` between December 15, 2026 and January 10, 2027.
+- Expires: 2027-01-10
+- Notes: Discount-only seasonal promo covering AI video, marketing, client management, and customer support tools.
+- Verified: 2026-12-29
+
+### Tencent Cloud Intl: Holiday Sale (2026–2027)
+- Offer: Up to 50% off annual cloud and AI plans (price locked for 12 months), plus order vouchers (e.g., Lighthouse $25 off $50 with code `XMS27NY50LH`)
+- Category: Cloud & Hosting
+- Apply: https://www.tencentcloud.com/act/pro/chrismas-newyear-annual-sale-2026-2027
+- Eligibility: Tencent Cloud International accounts; One voucher per order; Orders must be placed from the campaign product cards
+- How to apply: Redeem a voucher code at the top of the Tencent Cloud Holiday Sale page (or claim directly), select eligible annual products, and confirm the deduction at checkout.
+- Expires: Seasonal (Christmas–New Year 2026–2027; verify on official page)
+- Notes: Discount-only holiday promotion covering Lighthouse, compute scaling, LLM Token Plans, and multimodal/3D AI services.
+- Verified: 2026-12-29
+
+### ContentStudio: New Year 2027 Sale
+- Offer: Up to 50% off annual ContentStudio AI social media & content marketing plans (Standard 34% off saving $120/yr; Advanced 39% off saving $324/yr; higher tiers up to 50% off)
+- Category: Sales & Marketing
+- Apply: https://contentstudio.io/new-year
+- Eligibility: Annual plan purchases (30-day money-back guarantee); Includes monthly AI text/image/video credits and MCP integration
+- How to apply: Select a yearly plan directly on contentstudio.io/new-year; discount is applied automatically.
+- Expires: Seasonal (New Year 2027; verify on official page)
+- Notes: Discount-only seasonal offer for multi-channel social scheduling, analytics, and AI content generation.
+- Verified: 2026-12-29
+
+### ThinkRank: Holiday Sale 2026
+- Offer: 50% off every ThinkRank Pro SEO & AI MCP plugin plan, yearly ($49.50–$124.50/yr) or Visionary Lifetime ($249.50 vs $499, saving $249.50)
+- Category: Sales & Marketing
+- Apply: https://thinkrank.ai/holiday-sale-2026/
+- Eligibility: WordPress sites; Bring your own LLM API key for AI features; Applies to Starter, Innovator, Visionary yearly, and Visionary Lifetime
+- How to apply: Choose a plan directly on thinkrank.ai/holiday-sale-2026/; 50% holiday pricing is applied on the page.
+- Expires: Seasonal (Holiday 2026; verify on official page)
+- Notes: Discount-only offer for SEO rank tracking, schema, internal linking, and MCP server integration.
+- Verified: 2026-12-29
+
+### Apper: Christmas Sale
+- Offer: 50% off all Apper AI app-builder plans
+- Category: Design & No-code
+- Apply: https://apper.io/black-friday
+- Eligibility: New subscriptions via the Christmas Sale page; Connects with your existing Claude or ChatGPT subscription
+- How to apply: Claim the 50% off discount directly from apper.io/black-friday.
+- Expires: Seasonal (Christmas/Holiday 2026; verify on official page)
+- Notes: Discount-only seasonal promo for building and deploying hosted portals/apps with auth, database, and Stripe billing.
+- Verified: 2026-12-29
+
+### Synthesia: New Year Offer
+- Offer: 53% off Starter first month ($9 vs $19) and discounted Pro first month (from €19) on AI video creation and Syren video agent plans
+- Category: AI
+- Apply: https://www.synthesia.io/pricing
+- Eligibility: New customers and free-plan users upgrading to monthly Starter or Pro; Renews at standard price after month one
+- How to apply: Upgrade directly from synthesia.io/pricing while the New Year Offer countdown banner is live.
+- Expires: Limited-time New Year 2027 countdown (verify on official page)
+- Notes: Discount-only first-month promo (annual plans also discounted 38% / 3 months free).
+- Verified: 2026-12-29
+
+### ElevenLabs: First-Month Promo (Starter & Creator)
+- Offer: 83% off Starter first month ($1 vs $6) and 50% off Creator first month ($11 vs $22) for AI voice, TTS, STT, dubbing, and music
+- Category: AI
+- Apply: https://elevenlabs.io/pricing
+- Eligibility: Monthly Starter or Creator signups; Renews at regular monthly price ($6/mo or $22/mo) after month one
+- How to apply: Sign up for monthly Starter or Creator directly at elevenlabs.io/pricing.
+- Expires: Limited-time promotional pricing (verify on official page)
+- Notes: Discount-only first-month promo on creative plans; venture-backed startups should also check ElevenLabs Grants (standing catalog) or HubSpot's Christmas AI GTM Stack for 12 months free Scale.
+- Verified: 2026-12-29
