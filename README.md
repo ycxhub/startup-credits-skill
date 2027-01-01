@@ -11,7 +11,7 @@ Battle-tested in production: 350+ programs cataloged, ~280 triaged and 28 applic
 | File | What it is |
 |---|---|
 | [`SKILL.md`](SKILL.md) | The skill itself: fact-gathering questions, triage rules (including upfront credits vs. spend-matched/discount checks), fill/review/submit workflow, ledger template, post-application inbox triage & email-only follow-ups, Exa deep discovery schema, browser mechanics, eligibility-case writing |
-| [`startup-credits.md`](startup-credits.md) | Bundled snapshot of the merged catalog as of 2026-12-29: 377 standing programs (285 from `startupcredits.fyi` + 92 additional verified programs) plus a separate dated `Limited-Time & Seasonal Offers` section (15 active offers with expiry dates), also hosted at [ycxlabs.com/startup-credits.md](https://ycxlabs.com/startup-credits.md) |
+| [`startup-credits.md`](startup-credits.md) | Bundled snapshot of the merged catalog as of 2027-01-01: 385 standing programs (285 from `startupcredits.fyi` + 100 additional verified programs) plus a separate dated `Limited-Time & Seasonal Offers` section (22 active offers with expiry dates), also hosted at [ycxlabs.com/startup-credits.md](https://ycxlabs.com/startup-credits.md) |
 
 ## What the skill does
 
@@ -42,7 +42,7 @@ Battle-tested in production: 350+ programs cataloged, ~280 triaged and 28 applic
 ## Credits and sources
 
 - **Foundational catalog & schema:** [startupcredits.fyi](https://startupcredits.fyi) — the 285-program foundational catalog, agent playbook (`apply.md`), and filter-ready `Eligibility` schema, included here with full credit. Check their live list for updates.
-- **Merged catalog (377 standing programs + dated seasonal offers):** [ycxlabs.com/startup-credits.md](https://ycxlabs.com/startup-credits.md) — merges `startupcredits.fyi` with 92 additional verified standing programs (72 via Exa deep search on 2026-12-11, 4 from the Brex 25 on 2026-12-15, and 16 via weekly Exa deep search on 2026-12-29) plus a separate dated `Limited-Time & Seasonal Offers` section (15 active offers verified 2026-12-29).
+- **Merged catalog (385 standing programs + dated seasonal offers):** [ycxlabs.com/startup-credits.md](https://ycxlabs.com/startup-credits.md) — merges `startupcredits.fyi` with 100 additional verified standing programs (72 via Exa deep search on 2026-12-11, 4 from the Brex 25 on 2026-12-15, 16 via weekly Exa deep search on 2026-12-29, and 8 via weekly Exa deep search on 2027-01-01) plus a separate dated `Limited-Time & Seasonal Offers` section (22 active offers verified 2027-01-01).
 - **Methodology:** developed and battle-tested by [Devin](https://devin.ai) (Cognition AI) sessions applying for [Murf AI](https://murf.ai) in December 2026, at the direction of Chaitanya Y.
 - All program names, offers, and trademarks belong to their respective companies.
 
